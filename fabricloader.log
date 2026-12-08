@@ -1,0 +1,4 @@
+[04:51:05] [WARN] [FabricLoader/Resolution]: Mod resolution failed
+[04:51:05] [INFO] [FabricLoader/Resolution]: Immediate reason: [HARD_DEP_NO_CANDIDATE icys_better_horses 2.1.7 {depends minecraft @ [~1.20.1]}, ROOT_FORCELOAD_SINGLE icys_better_horses 2.1.7]
+[04:51:05] [INFO] [FabricLoader/Resolution]: Reason: [HARD_DEP icys_better_horses 2.1.7 {depends minecraft @ [~1.20.1]}]
+[04:51:05] [INFO] [FabricLoader/Resolution]: Fix: add [], remove [], replace [[icys_better_horses 2.1.7] -> add:icys_better_horses 1 ([(-∞,∞)])]

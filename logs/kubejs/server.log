@@ -1,0 +1,41 @@
+[16:16:56] [INIT] KubeJS 2101.7.2-build.377; MC 2101 NeoForge
+[16:16:56] [INIT] Loaded plugins:
+[16:16:56] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[16:16:56] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[16:16:56] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[16:16:56] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
+[16:16:56] [INIT] - com.evandev.fieldguide.neoforge.compat.kubejs.FieldGuideKubeJSPlugin
+[16:16:56] [INFO] server_scripts:main.js#3584: Loaded Java class 'net.minecraft.core.registries.BuiltInRegistries'
+[16:16:56] [INFO] Loaded script server_scripts:main.js in 0.029 s
+[16:16:56] [INFO] Loaded 1/1 KubeJS server scripts in 0.086 s with 0 errors and 0 warnings
+[16:16:57] [INFO] [minecraft:block] Found 576 tags, added 9 objects, removed 1 objects
+[16:16:57] [INFO] [minecraft:item] Found 975 tags, added 12 objects, removed 2 objects
+[16:16:58] [INFO] Processing recipes...
+[16:16:58] [INFO] Initializing recipe event...
+[16:16:58] [WARN] KubeRecipe.java#90: Failed to parse recipe 'minecraft:diamond_helmet[crafting_shapeless]'! Falling back to vanilla: Failed to read required component 'result: item_stack' - java.lang.IllegalStateException: No key id in MapLike[{"item":"minecraft:air"}]
+[16:16:58] [WARN] KubeRecipe.java#90: Failed to parse recipe 'minecraft:diamond_chestplate[crafting_shapeless]'! Falling back to vanilla: Failed to read required component 'result: item_stack' - java.lang.IllegalStateException: No key id in MapLike[{"item":"minecraft:air"}]
+[16:16:58] [WARN] KubeRecipe.java#90: Failed to parse recipe 'minecraft:diamond_leggings[crafting_shapeless]'! Falling back to vanilla: Failed to read required component 'result: item_stack' - java.lang.IllegalStateException: No key id in MapLike[{"item":"minecraft:air"}]
+[16:16:58] [WARN] KubeRecipe.java#90: Failed to parse recipe 'minecraft:diamond_boots[crafting_shapeless]'! Falling back to vanilla: Failed to read required component 'result: item_stack' - java.lang.IllegalStateException: No key id in MapLike[{"item":"minecraft:air"}]
+[16:16:58] [WARN] KubeRecipe.java#90: Failed to parse recipe 'minecraft:diamond_pickaxe[crafting_shapeless]'! Falling back to vanilla: Failed to read required component 'result: item_stack' - java.lang.IllegalStateException: No key id in MapLike[{"item":"minecraft:air"}]
+[16:16:58] [WARN] KubeRecipe.java#90: Failed to parse recipe 'overgeared_epic_knights:blasting/overgeared_steel_nugget_from_blasting[minecraft:blasting]'! Falling back to vanilla: Failed to read required component 'result: item_stack' - java.lang.IllegalStateException: Not a JSON object: "overgeared:steel_nugget"
+[16:16:58] [INFO] Found 7 482 recipes (skipped 1 672) in 183.2 ms
+[16:16:59] [INFO] server_scripts:main.js#3375: [KubeJS] Successfully removed recipes for 994 items and registered custom forging/pressing recipes.
+[16:16:59] [INFO] Posted recipe events in 1,346 s
+[16:16:59] [INFO] KubeJS modifications to recipe manager finished in 34.72 ms
+[16:16:59] [INFO] Added 244 recipes, removed 1288 recipes, modified 48 recipes, with 0 failed recipes taking 1,666 s in total
+[16:17:00] [INFO] server_scripts:main.js#3450: [LootJS] Registered loot modifiers: Diamond ores -> Diamond Shards, Chests/Mobs Diamond -> Shard, Iron Ingot -> Nugget, Boss Drops, Chests Steel Ingot removed.
+[16:17:01] [INFO] Server resource reload complete!
+[16:17:02] [INFO] Loaded Java class 'net.minecraft.world.entity.npc.VillagerTrades'
+[16:17:02] [INFO] Loaded Java class 'net.minecraft.resources.ResourceLocation'
+[16:17:02] [INFO] Loaded Java class 'net.minecraft.world.entity.npc.VillagerTrades$ItemsForEmeralds'
+[16:17:02] [INFO] Loaded Java class 'net.minecraft.world.entity.npc.VillagerTrades$EmeraldForItems'
+[16:17:02] [INFO] Loaded Java class 'net.minecraft.world.entity.npc.VillagerTrades$ItemsAndEmeraldsToItems'
+[16:17:02] [INFO] Loaded Java class 'net.minecraft.world.entity.npc.VillagerProfession'
+[16:17:02] [INFO] Loaded Java class 'java.util.Arrays'
+[16:17:02] [INFO] Loaded Java class 'java.util.Map'
+[16:17:02] [INFO] Loaded Java class 'java.lang.Object'
+[16:17:02] [ERROR] ! main.js#3797: [KubeJS] Error updating VillagerTrades: InternalError: The choice of Java constructor net.minecraft.world.entity.npc.VillagerTrades$EmeraldForItems matching JavaScript argument types (net.minecraft.world.item.Item,number,number,number) is ambiguous; candidate constructors are: 
+    net.minecraft.world.entity.npc.VillagerTrades$EmeraldForItems net.minecraft.world.entity.npc.VillagerTrades$EmeraldForItems(net.minecraft.world.level.ItemLike,int,int,int)
+    net.minecraft.world.entity.npc.VillagerTrades$EmeraldForItems net.minecraft.world.entity.npc.VillagerTrades$EmeraldForItems(net.minecraft.world.item.trading.ItemCost,int,int,int)
+[16:18:40] [INFO] Loaded Java class 'net.minecraft.world.entity.EquipmentSlot'
+[16:20:28] [INFO] Loaded Java class 'net.stirdrem.overgeared.components.ModComponents'

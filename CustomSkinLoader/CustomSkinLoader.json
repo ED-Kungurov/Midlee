@@ -1,0 +1,33 @@
+{
+  "version": "15.1",
+  "buildNumber": 41,
+  "loadlist": [
+    {
+      "name": "GameProfile",
+      "type": "GameProfile"
+    },
+    {
+      "name": "Hearth Cloud",
+      "type": "CustomSkinAPI",
+      "root": "https://hdlquzqngmglgqfwxkod.supabase.co/functions/v1/hearth-textures/"
+    },
+    {
+      "name": "Hearth local skin",
+      "type": "Legacy",
+      "checkPNG": false,
+      "skin": "LocalSkin/skins/{USERNAME}.png",
+      "model": "default",
+      "cape": "LocalSkin/capes/{USERNAME}.png"
+    }
+  ],
+  "enableTransparentSkin": true,
+  "forceLoadAllTextures": true,
+  "enableCape": true,
+  "threadPoolSize": 8,
+  "enableLogStdOut": false,
+  "cacheExpiry": 30,
+  "forceUpdateSkull": false,
+  "enableLocalProfileCache": false,
+  "enableCacheAutoClean": false,
+  "forceDisableCache": false
+}

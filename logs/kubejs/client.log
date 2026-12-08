@@ -1,0 +1,43 @@
+[16:16:37] [INIT] KubeJS 2101.7.2-build.377; MC 2101 NeoForge
+[16:16:37] [INIT] Loaded plugins:
+[16:16:37] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[16:16:37] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[16:16:37] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[16:16:37] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
+[16:16:37] [INIT] - com.evandev.fieldguide.neoforge.compat.kubejs.FieldGuideKubeJSPlugin
+[16:16:37] [INFO] Loaded script client_scripts:main.js in 0.049 s
+[16:16:37] [INFO] Loaded 1/1 KubeJS client scripts in 0.076 s with 0 errors and 0 warnings
+[16:16:42] [INFO] Client resource reload complete!
+[16:17:04] [ERROR] ! main.js#1229: [KubeJS JEI] Error purging items from JEI runtime: InternalError: Java class "dev.latvian.mods.kubejs.script.PlatformWrapper" has no public instance field or method named "isModLoaded".
+[16:17:07] [INFO] [KubeJS] Removed 26 recipe viewer categories.
+[16:17:07] [ERROR] ! main.js#1096: Error in 'RecipeViewerEvents.removeEntries': dev.latvian.mods.rhino.EvaluatorException: Java class "dev.latvian.mods.kubejs.script.PlatformWrapper" has no public instance field or method named "isModLoaded".
+[16:17:07] [ERROR] ! …rhino.EvaluatorException: Java class "…kubejs.script.PlatformWrapper" has no public instance field or method named "isModLoaded". (client_scripts:main.js#1096)
+[16:17:07] [ERROR] !   at …rhino.DefaultErrorReporter.runtimeError(DefaultErrorReporter.java:67)
+[16:17:07] [ERROR] !   at …rhino.Context.reportRuntimeError(Context.java:94)
+[16:17:07] [ERROR] !   at …rhino.Context.reportRuntimeError(Context.java:134)
+[16:17:07] [ERROR] !   at …rhino.Context.reportRuntimeError2(Context.java:111)
+[16:17:07] [ERROR] !   at …rhino.JavaMembers.reportMemberNotFound(JavaMembers.java:667)
+[16:17:07] [ERROR] !   at …rhino.NativeJavaClass.get(NativeJavaClass.java:169)
+[16:17:07] [ERROR] !   at …rhino.ScriptableObject.getProperty(ScriptableObject.java:364)
+[16:17:07] [ERROR] !   at …rhino.ScriptRuntime.getPropFunctionAndThisHelper(ScriptRuntime.java:1896)
+[16:17:07] [ERROR] !   at …rhino.ScriptRuntime.getPropFunctionAndThisInner(ScriptRuntime.java:1884)
+[16:17:07] [ERROR] !   at …rhino.ScriptRuntime.getPropFunctionAndThis(ScriptRuntime.java:1875)
+[16:17:07] [ERROR] !   at …rhino.Interpreter.interpretLoop(Interpreter.java:901)
+[16:17:07] [ERROR] !   at script(client_scripts:main.js:1096)
+[16:17:07] [ERROR] !   at …rhino.Interpreter.interpret(Interpreter.java:392)
+[16:17:07] [ERROR] !   at …rhino.InterpretedFunction.call(InterpretedFunction.java:72)
+[16:17:07] [ERROR] !   at …rhino.Context.callSync(Context.java:1192)
+[16:17:07] [ERROR] !   at …rhino.Context.doTopCall(Context.java:1209)
+[16:17:07] [ERROR] !   at …rhino.InterpretedFunction.call(InterpretedFunction.java:70)
+[16:17:07] [ERROR] !   at …rhino.Context.callSync(Context.java:1192)
+[16:17:07] [ERROR] !   at …rhino.ArrowFunction.call(ArrowFunction.java:42)
+[16:17:07] [ERROR] !   at …rhino.Context.callSync(Context.java:1192)
+[16:17:07] [ERROR] !   at …rhino.InterfaceAdapter.invoke(InterfaceAdapter.java:132)
+[16:17:07] [ERROR] !   at …rhino.VMBridge$AdapterInvocationHandler.invoke(VMBridge.java:75)
+[16:17:07] [ERROR] !   at TRANSFORMER/jdk.proxy3/jdk.proxy3.$Proxy118.onEvent(Unknown Source)
+[16:17:07] [ERROR] !   at …kubejs.event.EventHandlerContainer.handle(EventHandlerContainer.java:41)
+[16:17:07] [ERROR] !   at …kubejs.event.EventHandler.postInternal(EventHandler.java:213)
+[16:17:07] [ERROR] !   at …kubejs.event.TargetedEventHandler.post(TargetedEventHandler.java:79)
+[16:17:07] [ERROR] !   at …kubejs.integration.emi.KubeJSEMIPlugin.register(KubeJSEMIPlugin.java:69)
+[16:17:07] [ERROR] !   at dev.emi.emi.runtime.EmiReloadManager$ReloadWorker.run(EmiReloadManager.java:195)
+[16:17:07] [ERROR] !   at java.lang.Thread.run(Unknown Source)

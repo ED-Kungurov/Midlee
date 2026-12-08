@@ -1,0 +1,50 @@
+/give Ed irons_artifice:six_shooter
+/give Ed irons_artifice:blackpowder_revolver
+/give Ed irons_artifice:blunderbuss
+/kubejs hand
+/kubejs inventory
+/kubejs hand
+/time set day
+/livingwind strength 2.5
+/kubejs inventory
+/kubejs hand
+/kubejs inventory
+/kubejs hand
+/time set day
+/kubejs hand
+/kubejs inventory
+/time add 200d
+/kubejs hand
+/effect give Ed minecraft:night_vision infinite
+/gamerule keepInventory
+/gamerule keepInventory true
+/kubejs hand
+/time set night
+/kubejs hand
+/gamerule keepInventory true
+/time add 200d
+/kubejs hand
+/kubejs hotbar
+/kubejs hand
+/kubejs hotbar
+/kubejs hand
+/kubejs hotbar
+/kubejs hand
+/kubejs hotbar
+/kubejs inventory
+/kubejs hand
+/kubejs hotbar
+/kubejs hand
+/kubejs inventory
+/kubejs hand
+/kubejs inventory
+/kubejs hand
+/time set day
+/kubejs hand
+/time set day
+/weather thunder
+/time add 200d
+/locate structure minecraft:fortress
+/tp @s -256 ~ -288
+/effect give Ed minecraft:night_vision infinite
+/kill

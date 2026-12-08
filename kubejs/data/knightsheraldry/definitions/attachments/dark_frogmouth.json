@@ -1,0 +1,9 @@
+{
+  "armor": 3.0,
+  "armorSlot": "HELMET",
+  "deflectChance": 0.15,
+  "hungerDrainMultiplier": 0.0,
+  "toughness": 4.0,
+  "visoredHelmet": "knightsheraldry:v_shape",
+  "weight": 4.4
+}

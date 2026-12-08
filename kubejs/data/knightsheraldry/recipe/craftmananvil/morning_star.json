@@ -1,0 +1,30 @@
+{
+  "type": "stoneycore:craftman_anvil_crafting",
+  "chance": 0.25,
+  "hit_times": 7,
+  "ingredients": [
+    {
+      "finished_requirement": "finished",
+      "stack": {
+        "count": 1,
+        "id": "knightsheraldry:mace_head"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:stick"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:stick"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "knightsheraldry:morning_star"
+  }
+}

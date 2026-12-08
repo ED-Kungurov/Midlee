@@ -1,0 +1,9 @@
+{
+  "armor": 3.0,
+  "armorSlot": "HELMET",
+  "deflectChance": 0.15,
+  "hungerDrainMultiplier": 0.0,
+  "toughness": 4.0,
+  "visoredHelmet": "knightsheraldry:double_eyeslit_big_breathes_both",
+  "weight": 4.4
+}
