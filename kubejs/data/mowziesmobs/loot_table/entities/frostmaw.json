@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "name": "frostmaw_frozen_jacket",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "killed_by_player"
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "irons_artifice:frozen_jacket_modifier",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "name": "frostmaw_no_crystal",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "killed_by_player"
+        },
+        {
+          "condition": "minecraft:weather_check",
+          "raining": true
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "mowziesmobs:music_disc_petiole",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

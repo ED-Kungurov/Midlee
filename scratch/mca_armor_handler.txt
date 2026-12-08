@@ -1,0 +1,272 @@
+Compiled from "McaArmorHandler.java"
+public class com.heraldrymca.mca.McaArmorHandler {
+  public com.heraldrymca.mca.McaArmorHandler();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean isGuardOrArcher(net.minecraft.world.entity.npc.VillagerProfession);
+    Code:
+       0: aload_0
+       1: getstatic     #7                  // Field net/conczin/mca/registry/ProfessionsMCA.GUARD:Lnet/minecraft/world/entity/npc/VillagerProfession;
+       4: if_acmpeq     14
+       7: aload_0
+       8: getstatic     #13                 // Field net/conczin/mca/registry/ProfessionsMCA.ARCHER:Lnet/minecraft/world/entity/npc/VillagerProfession;
+      11: if_acmpne     18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  public static boolean isWearingModularArmor(net.conczin.mca.entity.VillagerEntityMCA, net.minecraft.world.entity.EquipmentSlot);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #16                 // Method net/conczin/mca/entity/VillagerEntityMCA.getItemBySlot:(Lnet/minecraft/world/entity/EquipmentSlot;)Lnet/minecraft/world/item/ItemStack;
+       5: astore_2
+       6: aload_2
+       7: invokevirtual #22                 // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+      10: ifne          27
+      13: aload_2
+      14: invokevirtual #28                 // Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;
+      17: instanceof    #32                 // class banduty/stoneycore/items/custom/armor/underarmor/SCUnderArmor
+      20: ifeq          27
+      23: iconst_1
+      24: goto          28
+      27: iconst_0
+      28: ireturn
+
+  public static boolean isWearingAnyModularArmor(net.conczin.mca.entity.VillagerEntityMCA);
+    Code:
+       0: iconst_4
+       1: anewarray     #34                 // class net/minecraft/world/entity/EquipmentSlot
+       4: dup
+       5: iconst_0
+       6: getstatic     #36                 // Field net/minecraft/world/entity/EquipmentSlot.HEAD:Lnet/minecraft/world/entity/EquipmentSlot;
+       9: aastore
+      10: dup
+      11: iconst_1
+      12: getstatic     #40                 // Field net/minecraft/world/entity/EquipmentSlot.CHEST:Lnet/minecraft/world/entity/EquipmentSlot;
+      15: aastore
+      16: dup
+      17: iconst_2
+      18: getstatic     #43                 // Field net/minecraft/world/entity/EquipmentSlot.LEGS:Lnet/minecraft/world/entity/EquipmentSlot;
+      21: aastore
+      22: dup
+      23: iconst_3
+      24: getstatic     #46                 // Field net/minecraft/world/entity/EquipmentSlot.FEET:Lnet/minecraft/world/entity/EquipmentSlot;
+      27: aastore
+      28: astore_1
+      29: aload_1
+      30: arraylength
+      31: istore_2
+      32: iconst_0
+      33: istore_3
+      34: iload_3
+      35: iload_2
+      36: if_icmpge     61
+      39: aload_1
+      40: iload_3
+      41: aaload
+      42: astore        4
+      44: aload_0
+      45: aload         4
+      47: invokestatic  #49                 // Method isWearingModularArmor:(Lnet/conczin/mca/entity/VillagerEntityMCA;Lnet/minecraft/world/entity/EquipmentSlot;)Z
+      50: ifeq          55
+      53: iconst_1
+      54: ireturn
+      55: iinc          3, 1
+      58: goto          34
+      61: iconst_0
+      62: ireturn
+
+  public static void equipGuardModularArmor(net.conczin.mca.entity.VillagerEntityMCA, boolean);
+    Code:
+       0: getstatic     #55                 // Field com/heraldrymca/config/ModConfig.COMMON:Lcom/heraldrymca/config/ModConfig$Common;
+       3: getfield      #61                 // Field com/heraldrymca/config/ModConfig$Common.enableNpcArmor:Lnet/neoforged/neoforge/common/ModConfigSpec$BooleanValue;
+       6: invokevirtual #67                 // Method net/neoforged/neoforge/common/ModConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+       9: checkcast     #73                 // class java/lang/Boolean
+      12: invokevirtual #75                 // Method java/lang/Boolean.booleanValue:()Z
+      15: ifne          19
+      18: return
+      19: aload_0
+      20: invokevirtual #78                 // Method net/conczin/mca/entity/VillagerEntityMCA.getProfession:()Lnet/minecraft/world/entity/npc/VillagerProfession;
+      23: astore_2
+      24: aload_2
+      25: invokestatic  #82                 // Method isGuardOrArcher:(Lnet/minecraft/world/entity/npc/VillagerProfession;)Z
+      28: ifne          32
+      31: return
+      32: iload_1
+      33: ifne          44
+      36: aload_0
+      37: invokestatic  #86                 // Method isWearingAnyModularArmor:(Lnet/conczin/mca/entity/VillagerEntityMCA;)Z
+      40: ifeq          44
+      43: return
+      44: aload_2
+      45: getstatic     #13                 // Field net/conczin/mca/registry/ProfessionsMCA.ARCHER:Lnet/minecraft/world/entity/npc/VillagerProfession;
+      48: if_acmpne     55
+      51: iconst_1
+      52: goto          56
+      55: iconst_0
+      56: istore_3
+      57: iconst_1
+      58: aload_0
+      59: invokevirtual #90                 // Method net/conczin/mca/entity/VillagerEntityMCA.getVillagerData:()Lnet/minecraft/world/entity/npc/VillagerData;
+      62: invokevirtual #94                 // Method net/minecraft/world/entity/npc/VillagerData.getLevel:()I
+      65: invokestatic  #100                // Method java/lang/Math.max:(II)I
+      68: istore        4
+      70: iconst_0
+      71: istore        5
+      73: aload_0
+      74: invokevirtual #106                // Method net/conczin/mca/entity/VillagerEntityMCA.getResidency:()Lnet/conczin/mca/entity/ai/Residency;
+      77: invokevirtual #110                // Method net/conczin/mca/entity/ai/Residency.getHomeVillage:()Ljava/util/Optional;
+      80: astore        6
+      82: aload         6
+      84: invokevirtual #116                // Method java/util/Optional.isPresent:()Z
+      87: ifeq          126
+      90: aload         6
+      92: invokevirtual #121                // Method java/util/Optional.get:()Ljava/lang/Object;
+      95: checkcast     #122                // class net/conczin/mca/server/world/data/Village
+      98: astore        7
+     100: aload         7
+     102: ldc           #124                // String armory
+     104: invokevirtual #126                // Method net/conczin/mca/server/world/data/Village.hasBuilding:(Ljava/lang/String;)Z
+     107: ifeq          113
+     110: iinc          5, 1
+     113: aload         7
+     115: ldc           #130                // String blacksmith
+     117: invokevirtual #126                // Method net/conczin/mca/server/world/data/Village.hasBuilding:(Ljava/lang/String;)Z
+     120: ifeq          126
+     123: iinc          5, 1
+     126: iload         4
+     128: iconst_1
+     129: if_icmpgt     138
+     132: iconst_1
+     133: istore        7
+     135: goto          153
+     138: iload         4
+     140: iconst_3
+     141: if_icmpgt     150
+     144: iconst_2
+     145: istore        7
+     147: goto          153
+     150: iconst_3
+     151: istore        7
+     153: aload_0
+     154: invokevirtual #132                // Method net/conczin/mca/entity/VillagerEntityMCA.getTraits:()Lnet/conczin/mca/entity/ai/Traits;
+     157: astore        8
+     159: aload         8
+     161: ifnull        209
+     164: aload         8
+     166: getstatic     #136                // Field net/conczin/mca/entity/ai/Traits.TOUGH:Lnet/conczin/mca/entity/ai/Traits$Trait;
+     169: invokevirtual #142                // Method net/conczin/mca/entity/ai/Traits.hasTrait:(Lnet/conczin/mca/entity/ai/Traits$Trait;)Z
+     172: ifeq          188
+     175: iconst_3
+     176: iload         7
+     178: iconst_1
+     179: iadd
+     180: invokestatic  #146                // Method java/lang/Math.min:(II)I
+     183: istore        7
+     185: goto          209
+     188: aload         8
+     190: getstatic     #149                // Field net/conczin/mca/entity/ai/Traits.WEAK:Lnet/conczin/mca/entity/ai/Traits$Trait;
+     193: invokevirtual #142                // Method net/conczin/mca/entity/ai/Traits.hasTrait:(Lnet/conczin/mca/entity/ai/Traits$Trait;)Z
+     196: ifeq          209
+     199: iconst_1
+     200: iload         7
+     202: iconst_1
+     203: isub
+     204: invokestatic  #100                // Method java/lang/Math.max:(II)I
+     207: istore        7
+     209: iload         5
+     211: iconst_2
+     212: if_icmplt     237
+     215: iload         7
+     217: iconst_3
+     218: if_icmpge     237
+     221: iload         4
+     223: iconst_2
+     224: if_icmplt     237
+     227: iconst_3
+     228: iload         7
+     230: iconst_1
+     231: iadd
+     232: invokestatic  #146                // Method java/lang/Math.min:(II)I
+     235: istore        7
+     237: getstatic     #55                 // Field com/heraldrymca/config/ModConfig.COMMON:Lcom/heraldrymca/config/ModConfig$Common;
+     240: getfield      #152                // Field com/heraldrymca/config/ModConfig$Common.npcAllowGoldenVariants:Lnet/neoforged/neoforge/common/ModConfigSpec$BooleanValue;
+     243: invokevirtual #67                 // Method net/neoforged/neoforge/common/ModConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+     246: checkcast     #73                 // class java/lang/Boolean
+     249: invokevirtual #75                 // Method java/lang/Boolean.booleanValue:()Z
+     252: ifeq          271
+     255: iload         5
+     257: iconst_2
+     258: if_icmpge     267
+     261: iload         4
+     263: iconst_4
+     264: if_icmplt     271
+     267: iconst_1
+     268: goto          272
+     271: iconst_0
+     272: istore        9
+     274: aload_0
+     275: invokevirtual #155                // Method net/conczin/mca/entity/VillagerEntityMCA.getUUID:()Ljava/util/UUID;
+     278: invokevirtual #159                // Method java/util/UUID.getMostSignificantBits:()J
+     281: aload_0
+     282: invokevirtual #155                // Method net/conczin/mca/entity/VillagerEntityMCA.getUUID:()Ljava/util/UUID;
+     285: invokevirtual #165                // Method java/util/UUID.getLeastSignificantBits:()J
+     288: lxor
+     289: lstore        10
+     291: lload         10
+     293: invokestatic  #168                // InterfaceMethod net/minecraft/util/RandomSource.create:(J)Lnet/minecraft/util/RandomSource;
+     296: astore        12
+     298: lload         10
+     300: getstatic     #174                // Field com/heraldrymca/armor/ModularArmorGenerator.MEDIEVAL_DYES:[I
+     303: arraylength
+     304: i2l
+     305: lrem
+     306: l2i
+     307: invokestatic  #180                // Method java/lang/Math.abs:(I)I
+     310: istore        13
+     312: getstatic     #174                // Field com/heraldrymca/armor/ModularArmorGenerator.MEDIEVAL_DYES:[I
+     315: iload         13
+     317: iaload
+     318: istore        14
+     320: iload         7
+     322: iload_3
+     323: iload         14
+     325: invokestatic  #184                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     328: aload         12
+     330: iload         9
+     332: invokestatic  #190                // Method com/heraldrymca/armor/ModularArmorGenerator.generateSuit:(IZLjava/lang/Integer;Lnet/minecraft/util/RandomSource;Z)Ljava/util/Map;
+     335: astore        15
+     337: aload         15
+     339: invokeinterface #194,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+     344: invokeinterface #200,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     349: astore        16
+     351: aload         16
+     353: invokeinterface #206,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     358: ifeq          417
+     361: aload         16
+     363: invokeinterface #211,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     368: checkcast     #214                // class java/util/Map$Entry
+     371: astore        17
+     373: aload         17
+     375: invokeinterface #216,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+     380: checkcast     #23                 // class net/minecraft/world/item/ItemStack
+     383: astore        18
+     385: aload         18
+     387: ifnull        414
+     390: aload         18
+     392: invokevirtual #22                 // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+     395: ifne          414
+     398: aload_0
+     399: aload         17
+     401: invokeinterface #219,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     406: checkcast     #34                 // class net/minecraft/world/entity/EquipmentSlot
+     409: aload         18
+     411: invokevirtual #222                // Method net/conczin/mca/entity/VillagerEntityMCA.setItemSlot:(Lnet/minecraft/world/entity/EquipmentSlot;Lnet/minecraft/world/item/ItemStack;)V
+     414: goto          351
+     417: return
+}

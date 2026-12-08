@@ -1,0 +1,26 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "two_handed_messer"
+  ],
+  "hammering": 7,
+  "key": {
+    "N": {
+      "item": "overgeared:steel_nugget"
+    },
+    "S": {
+      "item": "magistuarmory:small_steel_plate"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    " SS",
+    "NSN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_two_handed_messer_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

@@ -1,0 +1,890 @@
+[
+  {
+    "file": "aitk-1.2.2-neoforge+1.21.1.jar",
+    "id": "aitk",
+    "name": "Arrow In The Knee",
+    "license": "MIT",
+    "issue": "https://github.com/RazorPlay01/AITK/issues",
+    "url": "https://github.com/RazorPlay01/AITK"
+  },
+  {
+    "file": "ancient_remnants-1.0.2.2-neoforge.jar",
+    "id": "ancient_remnants",
+    "name": "Ancient Remnants",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "AnimatedHearts-2.1.0-NeoForge.jar",
+    "id": "animatedhearts",
+    "name": "Animated Hearts",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "antique-atlas-3.1.2+1.21.jar",
+    "id": "antique_atlas",
+    "name": "Antique Atlas",
+    "license": "LGPL-3.0-or-later",
+    "issue": "https://github.com/sisby-folk/antique-atlas/issues",
+    "url": "https://modrinth.com/mod/antique-atlas"
+  },
+  {
+    "file": "appleskin-neoforge-mc1.21-3.0.9.jar",
+    "id": "appleskin",
+    "name": "AppleSkin",
+    "license": "The Unlicense",
+    "issue": "https://github.com/squeek502/AppleSkin",
+    "url": "https://github.com/squeek502/AppleSkin"
+  },
+  {
+    "file": "apple_cows-1.0.1+1.21.1-neoforge.jar",
+    "id": "apple_cows",
+    "name": "Apple Cows",
+    "license": "All rights reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "architectury-13.0.11-neoforge.jar",
+    "id": "architectury",
+    "name": "Architectury",
+    "license": "GNU LGPLv3",
+    "issue": "https://github.com/shedaniel/architectury/issues",
+    "url": ""
+  },
+  {
+    "file": "baguettelib-1.21.1-NeoForge-2.0.7.jar",
+    "id": "baguettelib",
+    "name": "BaguetteLib",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "better-advanced-tooltips-2101.1.0-build.5.jar",
+    "id": "betteradvancedtooltips",
+    "name": "Better Advanced Tooltips",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+    "id": "bettercombat",
+    "name": "Better Combat",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "BetterThirdPerson-neoforge-1.9.0.jar",
+    "id": "betterthirdperson",
+    "name": "Better Third Person",
+    "license": "All Rights Reserved",
+    "issue": "https://www.curseforge.com/minecraft/mc-mods/better-third-person/issues",
+    "url": ""
+  },
+  {
+    "file": "better_mob_combat_reimagined-1.1.16.jar",
+    "id": "better_mob_combat_reimagined",
+    "name": "Better Mob Combat: Reimagined",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "block_factorys_bosses-2.1.2-neo-1.21.1.jar",
+    "id": "block_factorys_bosses",
+    "name": "Bosses'Rise",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bossesrise"
+  },
+  {
+    "file": "blueprint-1.21.1-8.2.0.jar",
+    "id": "blueprint",
+    "name": "Blueprint",
+    "license": "https://github.com/team-abnormals/blueprint/blob/main/LICENSE.txt",
+    "issue": "https://github.com/team-abnormals/blueprint/issues",
+    "url": "https://www.teamabnormals.com/mods/blueprint"
+  },
+  {
+    "file": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+    "id": "brewinandchewin",
+    "name": "Brewin' And Chewin'",
+    "license": "MIT",
+    "issue": "https://github.com/MerchantCalico/BrewinAndChewin/issues",
+    "url": ""
+  },
+  {
+    "file": "caelus-neoforge-7.0.1+1.21.1.jar",
+    "id": "caelus",
+    "name": "Caelus API",
+    "license": "LGPL-3.0-or-later",
+    "issue": "https://github.com/illusivesoulworks/caelus/issues",
+    "url": "https://github.com/illusivesoulworks/caelus"
+  },
+  {
+    "file": "caverns_and_chasms-1.21.1-3.0.1.jar",
+    "id": "caverns_and_chasms",
+    "name": "Caverns & Chasms",
+    "license": "https://github.com/team-abnormals/caverns_and_chasms/blob/main/LICENSE.txt",
+    "issue": "https://github.com/team-abnormals/caverns_and_chasms/issues",
+    "url": "https://www.teamabnormals.com/mods/caverns-and-chasms"
+  },
+  {
+    "file": "CinematicInteractions-Beta-0.18.6-NeoForge-1.21.1.jar",
+    "id": "cinematic",
+    "name": "Cinematic Interactions",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "cirrus-neoforge-1.21.1-1.4.2.jar",
+    "id": "cirrus",
+    "name": "Cirrus",
+    "license": "All Rights Reserved",
+    "issue": "https://github.com/JevenDev/Cirrus/issues",
+    "url": "https://github.com/JevenDev/Cirrus"
+  },
+  {
+    "file": "cloth-config-15.0.140-neoforge.jar",
+    "id": "cloth_config",
+    "name": "Cloth Config v15 API",
+    "license": "GNU LGPLv3",
+    "issue": "https://github.com/architectury/ClothConfig/issues/",
+    "url": ""
+  },
+  {
+    "file": "compatdelight-1.0.1.1.jar",
+    "id": "compatdelight",
+    "name": "Compat Delight",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "connector-2.0.0-beta.17+1.21.1-full.jar",
+    "id": "unknown",
+    "name": "unknown",
+    "license": "unknown",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "coolrain-1.21.1-NeoForge-1.0.2.jar",
+    "id": "coolrain",
+    "name": "Cool Rain",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "crampedness-1.21.1-neoforge-1.1.2.jar",
+    "id": "crampedness",
+    "name": "Crampedness",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "crawl-0.14.9.jar",
+    "id": "crawl",
+    "name": "Crawl",
+    "license": "WTFPL",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "create-1.21.1-6.0.10.jar",
+    "id": "create",
+    "name": "Create",
+    "license": "Read attached LICENSE.md",
+    "issue": "https://github.com/Creators-of-Create/Create/issues",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create"
+  },
+  {
+    "file": "curios-neoforge-9.5.1+1.21.1.jar",
+    "id": "curios",
+    "name": "Curios API",
+    "license": "LGPL-3.0-or-later",
+    "issue": "https://github.com/TheIllusiveC4/Curios/issues",
+    "url": "https://github.com/TheIllusiveC4/Curios"
+  },
+  {
+    "file": "CustomSkinLoader_Universal-15.1.jar",
+    "id": "customskinloader-bootstrap",
+    "name": "CustomSkinLoader Bootstrap",
+    "license": "GPL-3.0-only",
+    "issue": "https://github.com/xfl03/MCCustomSkinLoader/issues",
+    "url": "https://github.com/xfl03/MCCustomSkinLoader"
+  },
+  {
+    "file": "do_a_barrel_roll-neoforge-3.7.3+1.21.jar",
+    "id": "do_a_barrel_roll",
+    "name": "Do a Barrel Roll",
+    "license": "GPL-3.0",
+    "issue": "https://github.com/enjarai/do-a-barrel-roll/issues",
+    "url": "https://modrinth.com/mod/do-a-barrel-roll"
+  },
+  {
+    "file": "dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar",
+    "id": "dynamiclights",
+    "name": "Dynamic Lights",
+    "license": "Custom",
+    "issue": "",
+    "url": "https://modrinth.com/mod/7YjclEGc"
+  },
+  {
+    "file": "emf_compat_better_combat_neoforge_1.21.1_2.1.1.jar",
+    "id": "emf_compat_better_combat",
+    "name": "EMF Compat: Better Combat",
+    "license": "GNU GPL 3.0",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "emf_compat_core_neoforge_1.21.1_2.3.2.jar",
+    "id": "emf_compat_core",
+    "name": "EMF Compat: Core",
+    "license": "GNU GPL 3.0",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "emi-1.1.24+1.21.1+neoforge.jar",
+    "id": "emi",
+    "name": "EMI",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "emi_loot-0.7.9+1.21+neoforge.jar",
+    "id": "emi_loot",
+    "name": "EMI Loot",
+    "license": "MIT",
+    "issue": "https://github.com/fzzyhmstrs/EMI_loot/issues",
+    "url": "https://github.com/fzzyhmstrs/EMI_loot"
+  },
+  {
+    "file": "enchanted_fishing_line-1.0.0-neoforge-1.21.1.jar",
+    "id": "enchanted_fishing_line",
+    "name": "Enchanted Fishing Line",
+    "license": "ARR",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "entityculling-neoforge-1.11.3-mc1.21.1.jar",
+    "id": "entityculling",
+    "name": "EntityCulling",
+    "license": "tr7zw Protective License",
+    "issue": "https://github.com/tr7zw/EntityCulling/issues",
+    "url": "https://modrinth.com/mod/entityculling"
+  },
+  {
+    "file": "entity_model_features-3.3.12-1.21-neoforge.jar",
+    "id": "entity_model_features",
+    "name": "Entity Model Features",
+    "license": "LGPL-3.0",
+    "issue": "https://github.com/Traben-0/Entity_Texture_Features/issues",
+    "url": ""
+  },
+  {
+    "file": "entity_texture_features-7.2.6-1.21-neoforge.jar",
+    "id": "entity_texture_features",
+    "name": "Entity Texture Features",
+    "license": "LGPL-3.0",
+    "issue": "https://github.com/Traben-0/EmissiveMod/issues",
+    "url": ""
+  },
+  {
+    "file": "epic-knights-1.21.1-neoforge-10.17.jar",
+    "id": "magistuarmory",
+    "name": "Epic Knights: Shields, Armor and Weapons",
+    "license": "All Rights Reserved",
+    "issue": "https://github.com/Magistu/Epic-Knights/issues",
+    "url": ""
+  },
+  {
+    "file": "extra-mod-integrations-all-neoforge-1.0.3+1.21.1.jar",
+    "id": "extra_mod_integrations",
+    "name": "Extra Mod Integrations",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "FarmersDelight-1.21.1-1.3.4.jar",
+    "id": "farmersdelight",
+    "name": "Farmer's Delight",
+    "license": "MIT License",
+    "issue": "https://github.com/vectorwing/FarmersDelight/issues",
+    "url": "https://github.com/vectorwing/FarmersDelight"
+  },
+  {
+    "file": "ferritecore-7.0.3-neoforge.jar",
+    "id": "ferritecore",
+    "name": "Ferrite Core",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "fieldguide-1.22.4+1.21.1-neoforge.jar",
+    "id": "fieldguide",
+    "name": "Field Guide",
+    "license": "MIT",
+    "issue": "https://github.com/evanbones/FieldGuide/issues",
+    "url": ""
+  },
+  {
+    "file": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+    "id": "fabric_api",
+    "name": "Forgified Fabric API",
+    "license": "Apache-2.0",
+    "issue": "https://github.com/Sinytra/ForgifiedFabricAPI/issues",
+    "url": "https://github.com/Sinytra/ForgifiedFabricAPI"
+  },
+  {
+    "file": "fwa+1.21.1-neoforge-1.2.31.jar",
+    "id": "fwa",
+    "name": "Fancy World Animations",
+    "license": "MIT",
+    "issue": "https://github.com/maDU59/FancyWorldAnimations",
+    "url": ""
+  },
+  {
+    "file": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+    "id": "fzzy_config",
+    "name": "Fzzy Config",
+    "license": "TDL-M (https://github.com/fzzyhmstrs/Timefall-Development-Licence-Modified)",
+    "issue": "https://github.com/fzzyhmstrs/fconfig/issues",
+    "url": ""
+  },
+  {
+    "file": "geckolib-neoforge-1.21.1-4.9.3.jar",
+    "id": "geckolib",
+    "name": "GeckoLib 4",
+    "license": "MIT",
+    "issue": "https://github.com/bernie-g/geckolib/issues",
+    "url": "http://geckolib.com/"
+  },
+  {
+    "file": "ghosts-neoforge-1.21.1-1.3.5.jar",
+    "id": "ghosts",
+    "name": "Ghosts",
+    "license": "GNU GPLv3",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "gravestone-neoforge-1.21.1-1.0.40.jar",
+    "id": "gravestone",
+    "name": "Gravestone Mod",
+    "license": "All rights reserved",
+    "issue": "https://github.com/henkelmax/gravestone/issues",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gravestone-mod"
+  },
+  {
+    "file": "gravestonecurioscompat-1.21.1-NeoForge-4.2.0.jar",
+    "id": "gravestonecurioscompat",
+    "name": "Gravestone Curios Compatibility",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "hackersandslashers-1.1.4-beta-6.1.jar",
+    "id": "hackersandslashers",
+    "name": "Hackers 'n Slashers",
+    "license": "All rights reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "heraldry_mca_compat-1.0.0.jar",
+    "id": "heraldry_mca_compat",
+    "name": "Heraldry MCA Compat",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "icys-better-horses-2.1.8-neo-1.21.1.jar",
+    "id": "icys_better_horses",
+    "name": "Icy's Better Horses",
+    "license": "BML-1.0",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+    "id": "immediatelyfast",
+    "name": "ImmediatelyFast",
+    "license": "LGPL-3.0-or-later",
+    "issue": "https://github.com/RaphiMC/ImmediatelyFast/issues",
+    "url": "https://github.com/RaphiMC/ImmediatelyFast"
+  },
+  {
+    "file": "immersiveoverlays-1.8.6+1.21.1-neoforge.jar",
+    "id": "immersiveoverlays",
+    "name": "Immersive Overlays",
+    "license": "MIT",
+    "issue": "",
+    "url": "https://modrinth.com/mod/immersive-overlays"
+  },
+  {
+    "file": "immersive_horse_riding-1.21.1-NeoForge-2.0.0.jar",
+    "id": "immersive_horse_riding",
+    "name": "Immersive Horse Riding",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "immersive_melodies-neoforge-0.8.0+1.21.1.jar",
+    "id": "immersive_melodies",
+    "name": "Immersive Melodies",
+    "license": "GPL-3.0",
+    "issue": "https://github.com/Luke100000/ImmersiveMelodies/issues",
+    "url": "https://conczin.net/"
+  },
+  {
+    "file": "infernalexp-neoforge-1.21.1-0.3.20.jar",
+    "id": "infernalexp",
+    "name": "Infernal Expansion",
+    "license": "AGPL-3.0",
+    "issue": "https://github.com/infernalstudios/Infernal-Expansion-Redux/issues",
+    "url": ""
+  },
+  {
+    "file": "interactic-renewed-neoforge-0.2.3+1.21.1.jar",
+    "id": "interactic",
+    "name": "Interactic Renewed",
+    "license": "MIT",
+    "issue": "",
+    "url": "https://github.com/EmpireWarrior81/Interactic-Renewed"
+  },
+  {
+    "file": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "id": "iris",
+    "name": "Iris",
+    "license": "LGPL-3.0-only",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "irons_artifice-1.21.1-1.1.1.jar",
+    "id": "irons_artifice",
+    "name": "Iron's Arms 'n Artifice",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "irons_lib-1.21.1-2.3.0.jar",
+    "id": "irons_lib",
+    "name": "Iron's Lib",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "item_descriptions-2.8.0+1.21.1-neoforge.jar",
+    "id": "item_descriptions",
+    "name": "Item Descriptions",
+    "license": "MIT",
+    "issue": "",
+    "url": "https://moddedmc.wiki/en/project/item-descriptions/"
+  },
+  {
+    "file": "jamlib-neoforge-1.3.6+1.21.1.jar",
+    "id": "jamlib",
+    "name": "JamLib",
+    "license": "MIT",
+    "issue": "https://github.com/JamCoreModding/jamlib/issues",
+    "url": "https://github.com/JamCoreModding/jamlib"
+  },
+  {
+    "file": "jei-1.21.1-neoforge-19.70.0.469.jar",
+    "id": "jei",
+    "name": "Just Enough Items",
+    "license": "The MIT License (MIT)",
+    "issue": "https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jei"
+  },
+  {
+    "file": "knightsheraldry-neoforge-1.21.1-1.2.0.jar",
+    "id": "knightsheraldry",
+    "name": "Knights & Heraldry",
+    "license": "ARR",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "kotlinforforge-5.12.0-all.jar",
+    "id": "unknown",
+    "name": "unknown",
+    "license": "unknown",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "kubejs-neoforge-2101.7.2-build.377.jar",
+    "id": "kubejs",
+    "name": "KubeJS",
+    "license": "GNU LGPLv3",
+    "issue": "https://kubejs.com/support?source=kubejs&mc=2101&loader=neoforge",
+    "url": "https://kubejs.com"
+  },
+  {
+    "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+    "id": "lithium",
+    "name": "Lithium",
+    "license": "LGPL-3.0-only",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "lithostitched-1.8.1-neoforge-21.1.jar",
+    "id": "lithostitched",
+    "name": "Lithostitched",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "LivingWind-NeoForge-1.21.1-v1.3.1.jar",
+    "id": "livingwind",
+    "name": "Living Wind",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "lootjs-neoforge-1.21.1-3.7.0.jar",
+    "id": "lootjs",
+    "name": "LootJS",
+    "license": "GNU Lesser General Public License v3.0",
+    "issue": "https://github.com/AlmostReliable/lootjs/issues",
+    "url": ""
+  },
+  {
+    "file": "lukis-ancient-cities-v1.2.jar",
+    "id": "mr_lukis_ancientcities",
+    "name": "Luki's Ancient Cities",
+    "license": "LicenseRef-All-Rights-Reserved",
+    "issue": "",
+    "url": "https://modrinth.com/datapack/lukis-ancient-cities"
+  },
+  {
+    "file": "lukis-crazy-chambers-1.0.3.jar",
+    "id": "mr_lukis_crazychambers",
+    "name": "Luki's Crazy Chambers",
+    "license": "LicenseRef-All-Rights-Reserved",
+    "issue": "",
+    "url": "https://modrinth.com/datapack/lukis-crazy-chambers"
+  },
+  {
+    "file": "lukis-grand-capitals-1.1.3.jar",
+    "id": "mr_lukis_grandcapitals",
+    "name": "Luki's Grand Capitals",
+    "license": "LicenseRef-All-Rights-Reserved",
+    "issue": "",
+    "url": "https://modrinth.com/datapack/lukis-grand-capitals"
+  },
+  {
+    "file": "lukis-strongholds-v1.0.jar",
+    "id": "mr_lukis_strongholds",
+    "name": "Luki's Strongholds",
+    "license": "LicenseRef-All-Rights-Reserved",
+    "issue": "",
+    "url": "https://modrinth.com/datapack/lukis-strongholds"
+  },
+  {
+    "file": "lukis-woodland-mansions-v1.0.jar",
+    "id": "mr_lukis_woodlandmansions",
+    "name": "Luki's Woodland Mansions",
+    "license": "LicenseRef-All-Rights-Reserved",
+    "issue": "",
+    "url": "https://modrinth.com/datapack/lukis-woodland-mansions"
+  },
+  {
+    "file": "mc2_interactivefoliage-2.2.1-neoforge+1.21.1.jar",
+    "id": "mc2_interactivefoliage",
+    "name": "MC2 - Interactive Foliage",
+    "license": "CC-BY-NC-SA-4.0",
+    "issue": "https://github.com/Kart0/mc2-interactivefoliage/tree/main/issues",
+    "url": "https://github.com/Kart0/mc2-interactivefoliage/tree/main"
+  },
+  {
+    "file": "mca-neoforge-7.7.36-beta.3+1.21.1.jar",
+    "id": "mca",
+    "name": "Minecraft Comes Alive",
+    "license": "GPL-3.0",
+    "issue": "https://github.com/Luke100000/minecraft-comes-alive/issues",
+    "url": "https://conczin.net/"
+  },
+  {
+    "file": "mcacapitals-1.3.5.jar",
+    "id": "mcacapitals",
+    "name": "MCA Capitals",
+    "license": "GPL-3.0-or-later",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "mcqoy-0.4.1+neo-1.21.jar",
+    "id": "mcqoy",
+    "name": "Barebones McQoy",
+    "license": "EUPL-1.2",
+    "issue": "https://github.com/sisby-folk/mcqoy/issues",
+    "url": "https://modrinth.com/mod/mcqoy"
+  },
+  {
+    "file": "mezz_config-1.21.1-neoforge-0.6.9-standalone.jar",
+    "id": "unknown",
+    "name": "unknown",
+    "license": "unknown",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+    "id": "modernfix",
+    "name": "ModernFix",
+    "license": "GNU LGPL 3.0",
+    "issue": "https://github.com/embeddedt/ModernFix/issues",
+    "url": "https://modrinth.com/mod/modernfix"
+  },
+  {
+    "file": "modonomicon-1.21.1-neoforge-1.120.7.jar",
+    "id": "modonomicon",
+    "name": "Modonomicon",
+    "license": "MIT AND CC-BY-4.0",
+    "issue": "https://github.com/klikli-dev/modonomicon/issues",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modonomicon"
+  },
+  {
+    "file": "mowziesmobs-1.21.1-1.8.2.jar",
+    "id": "mowziesmobs",
+    "name": "Mowzie's Mobs",
+    "license": "custom",
+    "issue": "https://github.com/BobMowzie/MowziesMobs/issues",
+    "url": ""
+  },
+  {
+    "file": "naturalist-2.0.7-neoforge-1.21.1.jar",
+    "id": "naturalist",
+    "name": "Naturalist",
+    "license": "MIT",
+    "issue": "https://github.com/crispytwig/Naturalist/issues",
+    "url": ""
+  },
+  {
+    "file": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5.jar",
+    "id": "ohthetreesyoullgrow",
+    "name": "Oh The Trees You'll Grow",
+    "license": "LGPLv3",
+    "issue": "https://github.com/CorgiTaco/Oh-The-Trees-Youll-Grow/issues",
+    "url": ""
+  },
+  {
+    "file": "overgeared-neoforge-1.21.1-1.6.20.jar",
+    "id": "overgeared",
+    "name": "Overgeared: A Blacksmith Mod",
+    "license": "MIT",
+    "issue": "https://github.com/phuccom000/Overgeared-1.20.1/issues",
+    "url": "https://github.com/phuccom000/Overgeared-1.20.1"
+  },
+  {
+    "file": "overgeared_cinematic-1.0.0.jar",
+    "id": "overgeared_cinematic",
+    "name": "Overgeared Cinematic Interactions Compat",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "overgeared_epic_knights-1.21.1-1.1.1.jar",
+    "id": "overgeared_epic_knights",
+    "name": "Overgeared x Epic Knights",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "parry_priority_fix-1.0.0.jar",
+    "id": "parry_priority_fix",
+    "name": "Parry Priority Fix",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "Patchouli-1.21.1-93-NEOFORGE.jar",
+    "id": "patchouli",
+    "name": "Patchouli",
+    "license": "CC BY-NC-SA 3.0",
+    "issue": "https://github.com/VazkiiMods/Patchouli",
+    "url": ""
+  },
+  {
+    "file": "Platform-neoforge-1.21.1-1.4.2.jar",
+    "id": "platform",
+    "name": "Platform",
+    "license": "MIT",
+    "issue": "https://github.com/ItsBlackGear/Platform/issues",
+    "url": ""
+  },
+  {
+    "file": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+    "id": "playeranimator",
+    "name": "Player Animator",
+    "license": "MIT",
+    "issue": "",
+    "url": "https://github.com/KosmX/minecraftPlayerAnimator"
+  },
+  {
+    "file": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+    "id": "player_animation_library",
+    "name": "Player Animation Library",
+    "license": "MIT License",
+    "issue": "https://github.com/ZigyTheBird/PlayerAnimationLibrary/issues",
+    "url": "https://docs.zigythebird.com/pal/intro"
+  },
+  {
+    "file": "polymorph-neoforge-1.2.0+1.21.1.jar",
+    "id": "polymorph",
+    "name": "Polymorph",
+    "license": "LGPL-3.0-or-later",
+    "issue": "https://github.com/illusivesoulworks/polymorph/issues",
+    "url": "https://github.com/illusivesoulworks/polymorph"
+  },
+  {
+    "file": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+    "id": "presencefootsteps",
+    "name": "Presence Footsteps (NeoForge)",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "Pretty Rain-1.21.1-NeoForge-1.1.4.jar",
+    "id": "particlerain",
+    "name": "Pretty Rain",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+    "id": "puzzleslib",
+    "name": "Puzzles Lib",
+    "license": "MPL-2.0",
+    "issue": "https://github.com/Fuzss/puzzles-lib/issues",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/puzzles-lib"
+  },
+  {
+    "file": "rhino-2101.2.8-build.91.jar",
+    "id": "rhino",
+    "name": "Rhino",
+    "license": "MPL-2.0",
+    "issue": "https://kubejs.com/support?source=rhino&mc=2101&loader=neoforge",
+    "url": "https://kubejs.com"
+  },
+  {
+    "file": "rightclickharvest-neoforge-4.6.1+1.21.1.jar",
+    "id": "rightclickharvest",
+    "name": "Right Click Harvest",
+    "license": "MIT",
+    "issue": "https://github.com/JamCoreModding/right-click-harvest/issues",
+    "url": "https://github.com/JamCoreModding/right-click-harvest"
+  },
+  {
+    "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "id": "sodium",
+    "name": "Sodium",
+    "license": "Polyform-Shield-1.0.0",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "Stackable Potions-neoforge-1.21.1-1.0.0.jar",
+    "id": "stackablepotions",
+    "name": "Stackable Potions",
+    "license": "MIT",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "stoneycore-neoforge-1.21.1-1.2.0.jar",
+    "id": "stoneycore",
+    "name": "StoneyCore",
+    "license": "ARR",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "StreamsReflowing-1.21.1-neoforge-2.15.2.jar",
+    "id": "streamsreflowing",
+    "name": "StreamsReflowing",
+    "license": "All Rights Reserved",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "surveyor-1.2.4+1.21.jar",
+    "id": "surveyor",
+    "name": "Surveyor Map Framework",
+    "license": "LGPL-3.0-or-later",
+    "issue": "https://github.com/sisby-folk/surveyor/issues",
+    "url": "https://modrinth.com/mod/surveyor"
+  },
+  {
+    "file": "sway-2.4.5-neoforge+1.21.1.jar",
+    "id": "sway",
+    "name": "SWAY",
+    "license": "CC-BY-NC-SA-4.0",
+    "issue": "https://github.com/RazorPlay01/SWAY/issues",
+    "url": "https://github.com/RazorPlay01/SWAY"
+  },
+  {
+    "file": "touch_n_motion_neoforge_1.21.1_1.0.2.jar",
+    "id": "touch_n_motion",
+    "name": "Touch'n Motion",
+    "license": "GNU GPL 3.0",
+    "issue": "",
+    "url": ""
+  },
+  {
+    "file": "universalenchants-v21.1.9-mc1.21.1+neoforge.jar",
+    "id": "universalenchants",
+    "name": "Universal Enchants",
+    "license": "MPL-2.0",
+    "issue": "https://github.com/Fuzss/universalenchants/issues",
+    "url": "https://github.com/Fuzss/universalenchants"
+  },
+  {
+    "file": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+    "id": "vanillabackport",
+    "name": "VanillaBackport",
+    "license": "https://github.com/ItsBlackGear/VanillaBackport/blob/1.20.1/LICENSE.txt",
+    "issue": "https://github.com/ItsBlackGear/VanillaBackport/issues",
+    "url": ""
+  },
+  {
+    "file": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+    "id": "yet_another_config_lib_v3",
+    "name": "YetAnotherConfigLib",
+    "license": "LGPL-3.0-or-later",
+    "issue": "",
+    "url": ""
+  }
+]

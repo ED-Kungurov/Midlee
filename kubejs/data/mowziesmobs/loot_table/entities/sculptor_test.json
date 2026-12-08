@@ -1,0 +1,15 @@
+{
+  "pools": [
+    {
+      "name": "singularity_charge_modifier",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "irons_artifice:singularity_charge_modifier",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

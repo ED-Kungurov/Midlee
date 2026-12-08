@@ -1,0 +1,45 @@
+{
+  "type": "stoneycore:craftman_anvil_crafting",
+  "ingredients": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:leather"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:leather"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:string"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:string"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:string"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:string"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "knightsheraldry:torse"
+  }
+}

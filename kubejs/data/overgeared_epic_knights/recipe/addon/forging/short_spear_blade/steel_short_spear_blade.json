@@ -1,0 +1,27 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "short_spear"
+  ],
+  "hammering": 3,
+  "key": {
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    },
+    "N": {
+      "item": "overgeared:steel_nugget"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "N",
+    "I",
+    "N"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_short_spear_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

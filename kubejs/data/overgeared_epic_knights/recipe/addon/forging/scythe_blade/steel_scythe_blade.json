@@ -1,0 +1,23 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "scythe"
+  ],
+  "hammering": 6,
+  "key": {
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "III",
+    "  I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_scythe_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

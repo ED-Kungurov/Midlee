@@ -1,0 +1,16 @@
+{
+  "type": "stoneycore:craftman_anvil_crafting",
+  "chance": 0.75,
+  "ingredients": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "knightsheraldry:cuirass_piece"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "knightsheraldry:xiiii_plate_breastplate"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "round_mace"
+  ],
+  "hammering": 6,
+  "key": {
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    },
+    "N": {
+      "item": "overgeared:steel_nugget"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    " IN",
+    "  I",
+    "I  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_round_mace_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

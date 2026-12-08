@@ -1,0 +1,29 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "messer_sword"
+  ],
+  "hammering": 6,
+  "key": {
+    "B": {
+      "item": "overgeared_epic_knights:iron_shortsword_blade"
+    },
+    "I": {
+      "item": "overgeared:heated_iron_ingot"
+    },
+    "N": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "IN",
+    "B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:iron_messer_sword_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

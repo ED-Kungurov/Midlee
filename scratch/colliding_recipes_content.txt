@@ -1,0 +1,230 @@
+
+==================== boar_spear_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/boar_spear_blade/steel_boar_spear_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_boar_spear_blade'}
+Pattern:
+  'NI'
+  ' N'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+
+==================== bollock_dagger_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_bollock_dagger_blade'}
+Pattern:
+  'I'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== dagger_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_dagger_blade'}
+Pattern:
+  'I'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== francisca_axe_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/francisca_axe_blade/steel_francisca_axe_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_francisca_axe_blade'}
+Pattern:
+  'II'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== goedendag_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_goedendag_blade'}
+Pattern:
+  'I'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== heavy_crossbow_prodd ====================
+File: data/overgeared_epic_knights/recipe/forging/heavy_crossbow_prodd/steel_heavy_crossbow_prodd.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_heavy_crossbow_prodd'}
+Pattern:
+  '###'
+Key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== heavymace_blade ====================
+File: data/overgeared_epic_knights/recipe/forging/heavymace_blade/copper_heavymace_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:copper_heavymace_blade'}
+Pattern:
+  '##'
+  ' #'
+Key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/heavymace_blade/iron_heavymace_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:iron_heavymace_blade'}
+Pattern:
+  '##'
+  ' #'
+Key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/heavymace_blade/steel_heavymace_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_heavymace_blade'}
+Pattern:
+  '##'
+  ' #'
+Key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== katzbalger_blade ====================
+File: data/overgeared_epic_knights/recipe/forging/katzbalger_blade/copper_katzbalger_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:copper_katzbalger_blade'}
+Pattern:
+  '#'
+  '#'
+Key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/katzbalger_blade/iron_katzbalger_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:iron_katzbalger_blade'}
+Pattern:
+  '#'
+  '#'
+Key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/katzbalger_blade/steel_katzbalger_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_katzbalger_blade'}
+Pattern:
+  '#'
+  '#'
+Key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== lochaberaxe_blade ====================
+File: data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/copper_lochaberaxe_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:copper_lochaberaxe_blade'}
+Pattern:
+  '##'
+  '# '
+Key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/iron_lochaberaxe_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:iron_lochaberaxe_blade'}
+Pattern:
+  '##'
+  '# '
+Key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/steel_lochaberaxe_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_lochaberaxe_blade'}
+Pattern:
+  '##'
+  '# '
+Key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== parrying_dagger_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/parrying_dagger_blade/steel_parrying_dagger_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_parrying_dagger_blade'}
+Pattern:
+  'NI'
+  ' N'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+
+==================== pike_blade ====================
+File: data/overgeared_epic_knights/recipe/forging/pike_blade/copper_pike_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:copper_pike_blade'}
+Pattern:
+  '#'
+Key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/pike_blade/gold_pike_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:gold_pike_blade'}
+Pattern:
+  '#'
+Key: {'#': {'tag': 'c:ingots/gold'}}
+
+File: data/overgeared_epic_knights/recipe/forging/pike_blade/iron_pike_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:iron_pike_blade'}
+Pattern:
+  '#'
+Key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_pike_blade'}
+Pattern:
+  '#'
+Key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== plate ====================
+File: data/overgeared_epic_knights/recipe/forging/plate/gold_plate.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:gold_plate'}
+Pattern:
+  '#'
+Key: {'#': {'tag': 'c:ingots/gold'}}
+
+
+==================== rondel_dagger_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_rondel_dagger_blade'}
+Pattern:
+  'I'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== short_seax_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/short_seax_blade/steel_short_seax_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_short_seax_blade'}
+Pattern:
+  ' I'
+  'I '
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== short_spear_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_short_spear_blade'}
+Pattern:
+  'I'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== shortsword_blade ====================
+File: data/overgeared_epic_knights/recipe/forging/shortsword_blade/steel_shortsword_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_shortsword_blade'}
+Pattern:
+  ' #'
+  '# '
+Key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== stylet_blade ====================
+File: data/overgeared_epic_knights/recipe/forging/stylet_blade/copper_stylet_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:copper_stylet_blade'}
+Pattern:
+  '#'
+Key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/stylet_blade/gold_stylet_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:gold_stylet_blade'}
+Pattern:
+  '#'
+Key: {'#': {'tag': 'c:ingots/gold'}}
+
+File: data/overgeared_epic_knights/recipe/forging/stylet_blade/iron_stylet_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:iron_stylet_blade'}
+Pattern:
+  '#'
+Key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+File: data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_stylet_blade'}
+Pattern:
+  '#'
+Key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+
+==================== war_hammer_blade ====================
+File: data/overgeared_epic_knights/recipe/addon/forging/war_hammer_blade/steel_war_hammer_blade.json (source: kubejs)
+Result: {'count': 1, 'id': 'overgeared_epic_knights:steel_war_hammer_blade'}
+Pattern:
+  'I '
+  ' I'
+Key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+

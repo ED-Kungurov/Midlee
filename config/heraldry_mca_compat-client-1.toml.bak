@@ -1,0 +1,7 @@
+[rendering_fixes]
+	#Fix first-person armor layer clipping and Z-fighting (e.g. with FA+Player hand swaying resource pack).
+	fixFirstPersonZFighting = true
+	#Fix Knights & Heraldry helmet and armor synchronization with Fresh Animations CEM headwear/bones on mobs.
+	fixFreshAnimationsDesync = true
+	#Scale Knights & Heraldry helmets and armor to match MCA villager head size and proportions.
+	fixMcaVillagerArmorScaling = true

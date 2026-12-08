@@ -1,0 +1,37 @@
+[mob_spawning]
+	#Enable vanilla mobs (zombies, skeletons, piglins, etc.) spawning with Knights & Heraldry modular armor.
+	enableMobArmor = true
+	#Number of in-game days at which mob armor chance and tier reach maximum progression (capped at this value).
+	# Default: 200
+	# Range: 1 ~ 10000
+	mobArmorMaxDays = 200
+	#Base chance (0.0 to 1.0) for an eligible mob to spawn with Knights & Heraldry armor at Day 0.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	mobArmorBaseChance = 0.1
+	#Maximum chance (0.0 to 1.0) for an eligible mob to spawn with Knights & Heraldry armor at max days (e.g. Day 200).
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	mobArmorMaxChance = 0.6
+	#Maximum chance for individual attachment slots (cuirass, spaulders, visors, etc.) to be populated at max days.
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	mobArmorAttachmentMaxChance = 0.85
+	#Drop chance of equipped Knights & Heraldry armor when a mob is killed.
+	# Default: 0.085
+	# Range: 0.0 ~ 1.0
+	mobArmorDropChance = 0.085
+	#List of entity type IDs that can spawn with Knights & Heraldry modular armor.
+	eligibleMobList = ["minecraft:zombie", "minecraft:skeleton", "minecraft:husk", "minecraft:stray", "minecraft:drowned", "minecraft:wither_skeleton", "minecraft:piglin", "minecraft:piglin_brute", "minecraft:zombified_piglin"]
+
+[mca_npc]
+	#Enable MCA (Minecraft Comes Alive) Guards and Archers receiving Knights & Heraldry modular armor.
+	enableNpcArmor = true
+	#Automatically generate and randomize Knights & Heraldry modular armor when an NPC is assigned Guard/Archer class (via MCA Editor Book/Staff or naturally).
+	npcRandomizeOnClassAssign = true
+	#Allow high-level Guards/Knights in advanced villages (with armory/blacksmith) to spawn with golden-trimmed armor attachments.
+	npcAllowGoldenVariants = true
+	#Replace vanilla Wandering Traders with MCA NPC Adventurers carrying the trader's offers.
+	replaceWanderingTrader = true
+	#Equip replaced MCA Wandering Traders with medieval merchant accessories (chaperon/hood, cloak/surcoat, gambeson, gloves).
+	wanderingTraderCustomOutfit = true

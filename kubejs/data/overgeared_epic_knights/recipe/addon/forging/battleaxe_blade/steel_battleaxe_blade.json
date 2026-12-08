@@ -1,0 +1,23 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "battleaxe"
+  ],
+  "hammering": 6,
+  "key": {
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "II",
+    "II"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_battleaxe_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

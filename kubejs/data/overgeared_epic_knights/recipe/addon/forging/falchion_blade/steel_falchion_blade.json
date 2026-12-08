@@ -1,0 +1,30 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "falchion"
+  ],
+  "hammering": 7,
+  "key": {
+    "#": {
+      "item": "overgeared_epic_knights:steel_shortsword_blade"
+    },
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    },
+    "N": {
+      "item": "overgeared:steel_nugget"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "  I",
+    " I ",
+    "N#N"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_falchion_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

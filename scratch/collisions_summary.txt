@@ -1,0 +1,207 @@
+=== COLLISIONS WITH BASE OVERGEARED RECIPES (23) ===
+OG: overgeared:copper_axe_head (data/overgeared/recipe/copper_axe_head.json)
+  vs OEK: overgeared_epic_knights:copper_lochaberaxe_blade (data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/copper_lochaberaxe_blade.json)
+  Slots count: 4
+
+OG: overgeared:copper_axe_head (data/overgeared/recipe/copper_axe_head_2.json)
+  vs OEK: overgeared_epic_knights:copper_heavymace_blade (data/overgeared_epic_knights/recipe/forging/heavymace_blade/copper_heavymace_blade.json)
+  Slots count: 4
+
+OG: overgeared:copper_shovel_head (data/overgeared/recipe/copper_shovel_head.json)
+  vs OEK: overgeared_epic_knights:copper_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/copper_pike_blade.json)
+  Slots count: 9
+
+OG: overgeared:copper_shovel_head (data/overgeared/recipe/copper_shovel_head.json)
+  vs OEK: overgeared_epic_knights:copper_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/copper_stylet_blade.json)
+  Slots count: 9
+
+OG: overgeared:copper_sword_blade (data/overgeared/recipe/copper_sword_blade.json)
+  vs OEK: overgeared_epic_knights:copper_katzbalger_blade (data/overgeared_epic_knights/recipe/forging/katzbalger_blade/copper_katzbalger_blade.json)
+  Slots count: 6
+
+OG: overgeared:iron_axe_head (data/overgeared/recipe/iron_axe_head.json)
+  vs OEK: overgeared_epic_knights:iron_lochaberaxe_blade (data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/iron_lochaberaxe_blade.json)
+  Slots count: 4
+
+OG: overgeared:iron_axe_head (data/overgeared/recipe/iron_axe_head_2.json)
+  vs OEK: overgeared_epic_knights:iron_heavymace_blade (data/overgeared_epic_knights/recipe/forging/heavymace_blade/iron_heavymace_blade.json)
+  Slots count: 4
+
+OG: overgeared:iron_shovel_head (data/overgeared/recipe/iron_shovel_head.json)
+  vs OEK: overgeared_epic_knights:iron_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/iron_pike_blade.json)
+  Slots count: 9
+
+OG: overgeared:iron_shovel_head (data/overgeared/recipe/iron_shovel_head.json)
+  vs OEK: overgeared_epic_knights:iron_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/iron_stylet_blade.json)
+  Slots count: 9
+
+OG: overgeared:iron_sword_blade (data/overgeared/recipe/iron_sword_blade.json)
+  vs OEK: overgeared_epic_knights:iron_katzbalger_blade (data/overgeared_epic_knights/recipe/forging/katzbalger_blade/iron_katzbalger_blade.json)
+  Slots count: 6
+
+OG: overgeared:steel_axe_head (data/overgeared/recipe/steel_axe_head.json)
+  vs OEK: overgeared_epic_knights:steel_lochaberaxe_blade (data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/steel_lochaberaxe_blade.json)
+  Slots count: 4
+
+OG: overgeared:steel_axe_head (data/overgeared/recipe/steel_axe_head_2.json)
+  vs OEK: overgeared_epic_knights:steel_heavymace_blade (data/overgeared_epic_knights/recipe/forging/heavymace_blade/steel_heavymace_blade.json)
+  Slots count: 4
+
+OG: overgeared:steel_hammer_head (data/overgeared/recipe/steel_hammer_head.json)
+  vs OEK: overgeared_epic_knights:steel_war_hammer_blade (data/overgeared_epic_knights/recipe/addon/forging/war_hammer_blade/steel_war_hammer_blade.json)
+  Slots count: 4
+
+OG: overgeared:steel_hoe_head (data/overgeared/recipe/steel_hoe_head.json)
+  vs OEK: overgeared_epic_knights:steel_francisca_axe_blade (data/overgeared_epic_knights/recipe/addon/forging/francisca_axe_blade/steel_francisca_axe_blade.json)
+  Slots count: 6
+
+OG: overgeared:steel_pickaxe_head (data/overgeared/recipe/steel_pickaxe_head.json)
+  vs OEK: overgeared_epic_knights:steel_heavy_crossbow_prodd (data/overgeared_epic_knights/recipe/forging/heavy_crossbow_prodd/steel_heavy_crossbow_prodd.json)
+  Slots count: 3
+
+OG: overgeared:steel_shovel_head (data/overgeared/recipe/steel_shovel_head.json)
+  vs OEK: overgeared_epic_knights:steel_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json)
+  Slots count: 9
+
+OG: overgeared:steel_shovel_head (data/overgeared/recipe/steel_shovel_head.json)
+  vs OEK: overgeared_epic_knights:steel_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json)
+  Slots count: 9
+
+OG: overgeared:steel_shovel_head (data/overgeared/recipe/steel_shovel_head.json)
+  vs OEK: overgeared_epic_knights:steel_bollock_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json)
+  Slots count: 9
+
+OG: overgeared:steel_shovel_head (data/overgeared/recipe/steel_shovel_head.json)
+  vs OEK: overgeared_epic_knights:steel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json)
+  Slots count: 9
+
+OG: overgeared:steel_shovel_head (data/overgeared/recipe/steel_shovel_head.json)
+  vs OEK: overgeared_epic_knights:steel_goedendag_blade (data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json)
+  Slots count: 9
+
+OG: overgeared:steel_shovel_head (data/overgeared/recipe/steel_shovel_head.json)
+  vs OEK: overgeared_epic_knights:steel_rondel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json)
+  Slots count: 9
+
+OG: overgeared:steel_shovel_head (data/overgeared/recipe/steel_shovel_head.json)
+  vs OEK: overgeared_epic_knights:steel_short_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json)
+  Slots count: 9
+
+OG: overgeared:steel_sword_blade (data/overgeared/recipe/steel_sword_blade.json)
+  vs OEK: overgeared_epic_knights:steel_katzbalger_blade (data/overgeared_epic_knights/recipe/forging/katzbalger_blade/steel_katzbalger_blade.json)
+  Slots count: 6
+
+
+=== COLLISIONS BETWEEN OEK RECIPES (28) ===
+OEK 1: overgeared_epic_knights:copper_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/copper_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:copper_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/copper_stylet_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:gold_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/gold_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:gold_plate (data/overgeared_epic_knights/recipe/forging/plate/gold_plate.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:gold_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/gold_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:gold_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/gold_stylet_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:iron_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/iron_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:iron_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/iron_stylet_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_bollock_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_goedendag_blade (data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_rondel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_pike_blade (data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_short_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:gold_plate (data/overgeared_epic_knights/recipe/forging/plate/gold_plate.json)
+  vs OEK 2: overgeared_epic_knights:gold_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/gold_stylet_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_shortsword_blade (data/overgeared_epic_knights/recipe/forging/shortsword_blade/steel_shortsword_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_short_seax_blade (data/overgeared_epic_knights/recipe/addon/forging/short_seax_blade/steel_short_seax_blade.json)
+  Slots count: 4
+
+OEK 1: overgeared_epic_knights:steel_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_bollock_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_goedendag_blade (data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_rondel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_stylet_blade (data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_short_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_boar_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/boar_spear_blade/steel_boar_spear_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_parrying_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/parrying_dagger_blade/steel_parrying_dagger_blade.json)
+  Slots count: 4
+
+OEK 1: overgeared_epic_knights:steel_bollock_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_bollock_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_goedendag_blade (data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_bollock_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_rondel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_bollock_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_short_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_goedendag_blade (data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_rondel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_short_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_goedendag_blade (data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_rondel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_goedendag_blade (data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_short_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json)
+  Slots count: 9
+
+OEK 1: overgeared_epic_knights:steel_rondel_dagger_blade (data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json)
+  vs OEK 2: overgeared_epic_knights:steel_short_spear_blade (data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json)
+  Slots count: 9
+

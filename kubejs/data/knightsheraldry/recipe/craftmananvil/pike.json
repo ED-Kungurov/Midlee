@@ -1,0 +1,25 @@
+{
+  "type": "stoneycore:craftman_anvil_crafting",
+  "chance": 0.9,
+  "ingredients": [
+    {
+      "finished_requirement": "finished",
+      "stack": {
+        "count": 1,
+        "id": "knightsheraldry:spear_head"
+      }
+    },
+    {
+      "stack": {},
+      "tag": "minecraft:logs"
+    },
+    {
+      "stack": {},
+      "tag": "minecraft:logs"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "knightsheraldry:pike"
+  }
+}

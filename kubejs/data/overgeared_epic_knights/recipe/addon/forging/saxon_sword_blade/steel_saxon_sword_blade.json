@@ -1,0 +1,27 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "saxon_sword"
+  ],
+  "hammering": 5,
+  "key": {
+    "#": {
+      "item": "overgeared_epic_knights:steel_shortsword_blade"
+    },
+    "N": {
+      "item": "overgeared:steel_nugget"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "  N",
+    " # ",
+    "N  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_saxon_sword_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

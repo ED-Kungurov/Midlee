@@ -1,0 +1,24 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "bar_mace"
+  ],
+  "hammering": 8,
+  "key": {
+    "S": {
+      "item": "magistuarmory:small_steel_plate"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    " SS",
+    "SSS",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_bar_mace_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

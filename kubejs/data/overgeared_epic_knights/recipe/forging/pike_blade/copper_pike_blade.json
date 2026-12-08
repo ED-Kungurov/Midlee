@@ -1,0 +1,27 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "pike"
+  ],
+  "hammering": 3,
+  "key": {
+    "N": {
+      "item": "overgeared:copper_nugget"
+    },
+    "I": {
+      "item": "overgeared:heated_copper_ingot"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "N",
+    "I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:copper_pike_blade"
+  },
+  "show_notification": false,
+  "tier": "stone",
+  "requires_blueprint": false
+}

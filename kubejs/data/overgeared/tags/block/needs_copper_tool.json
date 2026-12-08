@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:raw_iron_block",
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:iron_block",
+    "create:zinc_ore",
+    "create:deepslate_zinc_ore",
+    "create:raw_zinc_block",
+    "create:zinc_block"
+  ]
+}

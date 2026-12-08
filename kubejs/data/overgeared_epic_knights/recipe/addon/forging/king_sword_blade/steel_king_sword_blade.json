@@ -1,0 +1,30 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "king_sword"
+  ],
+  "hammering": 7,
+  "key": {
+    "#": {
+      "item": "overgeared_epic_knights:steel_shortsword_blade"
+    },
+    "G": {
+      "tag": "c:nuggets/gold"
+    },
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "  I",
+    "GI ",
+    "#G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_king_sword_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

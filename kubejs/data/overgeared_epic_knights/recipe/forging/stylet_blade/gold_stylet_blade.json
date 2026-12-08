@@ -1,0 +1,23 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "stylet"
+  ],
+  "hammering": 3,
+  "key": {
+    "N": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "N",
+    "N"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:gold_stylet_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

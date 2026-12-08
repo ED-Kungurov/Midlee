@@ -1,0 +1,154 @@
+{
+  "parent": "minecraft:story/smelt_iron",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "knightsheraldry:plate_cuirass"
+    },
+    "title": {
+      "translate": "advancements.story.obtain_armor.title"
+    },
+    "description": {
+      "translate": "advancements.story.obtain_armor.description"
+    }
+  },
+  "criteria": {
+    "knightsheraldry_gambeson": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:gambeson"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_hauberk": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:hauberk"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_brigandine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:brigandine"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_plate_cuirass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:plate_cuirass"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_maximillian_cuirass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:maximillian_cuirass"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_dark_plate_cuirass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:dark_plate_cuirass"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_golden_plate_cuirass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:golden_plate_cuirass"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_dark_brigandine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:dark_brigandine"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_golden_brigandine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:golden_brigandine"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_xiiii_plate_breastplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:xiiii_plate_breastplate"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_dark_xiiii_plate_breastplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:dark_xiiii_plate_breastplate"
+          }
+        ]
+      }
+    },
+    "knightsheraldry_golden_xiiii_plate_breastplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "knightsheraldry:golden_xiiii_plate_breastplate"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "knightsheraldry_gambeson",
+      "knightsheraldry_hauberk",
+      "knightsheraldry_brigandine",
+      "knightsheraldry_plate_cuirass",
+      "knightsheraldry_maximillian_cuirass",
+      "knightsheraldry_dark_plate_cuirass",
+      "knightsheraldry_golden_plate_cuirass",
+      "knightsheraldry_dark_brigandine",
+      "knightsheraldry_golden_brigandine",
+      "knightsheraldry_xiiii_plate_breastplate",
+      "knightsheraldry_dark_xiiii_plate_breastplate",
+      "knightsheraldry_golden_xiiii_plate_breastplate"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
