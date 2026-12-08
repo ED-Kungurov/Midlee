@@ -1,0 +1,28 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "katzbalger"
+  ],
+  "hammering": 4,
+  "key": {
+    "N": {
+      "item": "overgeared:copper_nugget"
+    },
+    "I": {
+      "item": "overgeared:heated_copper_ingot"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "N ",
+    " I",
+    " I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:copper_katzbalger_blade"
+  },
+  "show_notification": false,
+  "tier": "stone",
+  "requires_blueprint": false
+}

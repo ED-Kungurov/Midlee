@@ -1,0 +1,66 @@
+Проблема полностью решена **без написания отдельного мода** — исключительно через конфиги и теги данных.
+
+---
+
+### Почему это происходило
+
+При исследовании байткода всех трёх модов выяснилось точное устройство конфликта:
+
+1. **Как работает парирование в [Hackers 'n Slashers](file:///c:/Users/1/AppData/Roaming/Hearth/profiles/Midlee/mods/hackersandslashers-1.1.4-beta-6.1.jar):**
+   При нажатии ПКМ мод проверяет метод `ItemHelper.isHoldingParryItem(...)`:
+   ```java
+   switch (stack.getUseAnimation()) {
+       case BLOCK:
+       case BOW:
+       case CROSSBOW:
+       case DRINK:
+       case EAT:
+       case SPEAR:
+           hasSpecialAnim = true;
+           break;
+       default:
+           hasSpecialAnim = false;
+   }
+   return hasModifiers && !hasSpecialAnim;
+   ```
+   Если предмет возвращает анимацию `UseAnim.BLOCK`, Hackers 'n Slashers считает его щитом или предметом с отдельной механикой удержания и **полностью блокирует своё парирование**.
+
+2. **Почему включался блок из Knights & Heraldry:**
+   Knights & Heraldry использует библиотеку `StoneyCore`. Все его оружия прописаны в теге `#stoneycore:weapons_shield`. Миксин StoneyCore проверяет этот тег и принудительно выставляет оружию `UseAnim.BLOCK`, а при клике ПКМ запускает стойку блока со стаминой. Из-за этого Hackers 'n Slashers отключался для этих мечей.
+
+3. **Почему механика не работала с оружием из Epic Knights:**
+   В самом моде Epic Knights (`magistuarmory`) класс `MedievalWeaponItem` изначально имеет свой встроенный блок оружием (`canBlock() = true`), который каждый тик в инвентаре активирует режим блока и выставляет `UseAnim.BLOCK`. Hackers 'n Slashers видел эту анимацию блока и отказывался активировать своё парирование.
+
+---
+
+### Что было сделано
+
+1. **Включена поддержка для Epic Knights:**
+   В файле конфигурации [general.json5](file:///c:/Users/1/AppData/Roaming/Hearth/profiles/Midlee/config/epicknights/general.json5#L22-L24) включена опция, специально заложенная авторами Epic Knights для совместимости с боевыми модами:
+   ```json5
+   // If true, you can't block with the weapons from the mod. It's recommended to set to true to avoid conflicts with some combat mods. Default value is false.
+   "disableWeaponBlocking": true
+   ```
+   *Теперь оружия из Epic Knights больше не возвращают `UseAnim.BLOCK`, и Hackers 'n Slashers автоматически распознаёт их как оружие для парирования.*
+
+2. **Отключен блок оружием из Knights & Heraldry (StoneyCore):**
+   - Создан оверрайд тега [weapons_shield.json](file:///c:/Users/1/AppData/Roaming/Hearth/profiles/Midlee/kubejs/data/stoneycore/tags/item/weapons_shield.json):
+     ```json
+     {
+       "replace": true,
+       "values": []
+     }
+     ```
+   - В [kubejs/server_scripts/main.js](file:///c:/Users/1/AppData/Roaming/Hearth/profiles/Midlee/kubejs/server_scripts/main.js#L2917-L2921) добавлена очистка тега при загрузке:
+     ```javascript
+     ServerEvents.tags('item', event => {
+         event.removeAll('stoneycore:weapons_shield');
+     });
+     ```
+   - В [stoneycore-common.toml](file:///c:/Users/1/AppData/Roaming/Hearth/profiles/Midlee/config/stoneycore-common.toml#L8-L10) отключен расчёт парирования StoneyCore (`parry = false`).
+
+---
+
+### Результат
+* Неудобный блок со стаминой из Knights & Heraldry отключён.
+* Оружия из **Epic Knights** (и оружия из Knights & Heraldry) теперь полноценно работают с системой парирования **Hackers 'n Slashers**: проигрываются соответствующие анимации Player Animation Lib, работают окно парирования, оглушение врагов (Stagger), отражение снарядов и рипост.

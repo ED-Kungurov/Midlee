@@ -1,0 +1,40 @@
+{
+  "type": "stoneycore:craftman_anvil_crafting",
+  "ingredients": [
+    {
+      "finished_requirement": "not_finished",
+      "stack": {
+        "count": 1,
+        "id": "knightsheraldry:teutonic_gold_wings"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:black_dye"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:black_dye"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:feather"
+      }
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "minecraft:feather"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "knightsheraldry:teutonic_black_wings"
+  }
+}

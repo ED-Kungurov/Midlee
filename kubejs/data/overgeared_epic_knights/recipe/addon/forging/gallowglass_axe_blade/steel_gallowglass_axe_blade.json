@@ -1,0 +1,23 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "gallowglass_axe"
+  ],
+  "hammering": 5,
+  "key": {
+    "P": {
+      "item": "overgeared:steel_plate"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    " P",
+    "PP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_gallowglass_axe_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

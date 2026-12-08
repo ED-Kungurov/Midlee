@@ -1,0 +1,820 @@
+overgeared_epic_knights:steel_arming_sword_type_xiii_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/arming_sword_type_xiii_blade/steel_arming_sword_type_xiii_blade.json
+  pattern: [' N ', 'N#N', 'NNN']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_arming_sword_type_xiv_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/arming_sword_type_xiv_blade/steel_arming_sword_type_xiv_blade.json
+  pattern: ['NNN', 'N#N', ' N ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_arming_sword_type_xv_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/arming_sword_type_xv_blade/steel_arming_sword_type_xv_blade.json
+  pattern: [' NN', 'N#N', 'NN ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_bar_mace_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/bar_mace_blade/steel_bar_mace_blade.json
+  pattern: [' SS', 'SSS', ' S ']
+  key: {'S': {'item': 'magistuarmory:small_steel_plate'}}
+
+overgeared_epic_knights:steel_battleaxe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/battleaxe_blade/steel_battleaxe_blade.json
+  pattern: ['II', 'II']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_billhook_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/billhook_blade/steel_billhook_blade.json
+  pattern: ['NP ', '  N']
+  key: {'N': {'item': 'overgeared:steel_nugget'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_boar_spear_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/boar_spear_blade/steel_boar_spear_blade.json
+  pattern: ['NI', ' N']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_bollock_dagger_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/bollock_dagger_blade/steel_bollock_dagger_blade.json
+  pattern: ['I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_broadaxe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/broadaxe_blade/steel_broadaxe_blade.json
+  pattern: [' I', 'II']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_cavalry_saber_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/cavalry_saber_blade/steel_cavalry_saber_blade.json
+  pattern: [' II', 'II ']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_crow_beak_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/crow_beak_blade/steel_crow_beak_blade.json
+  pattern: ['II ', '  N']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_cutlass_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/cutlass_blade/steel_cutlass_blade.json
+  pattern: [' II', 'I  ']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_dagger_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/dagger_blade/steel_dagger_blade.json
+  pattern: ['I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_daneaxe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/daneaxe_blade/steel_daneaxe_blade.json
+  pattern: [' P', 'PI']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_english_poleaxe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/english_poleaxe_blade/steel_english_poleaxe_blade.json
+  pattern: ['PI ', '  I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_executioners_sword_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/executioners_sword_blade/steel_executioners_sword_blade.json
+  pattern: ['  I', 'NI ', '#N ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_falchion_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/falchion_blade/steel_falchion_blade.json
+  pattern: ['  I', ' I ', 'N#N']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_fauchard_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/fauchard_blade/steel_fauchard_blade.json
+  pattern: ['PN', ' I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_feder_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/feder_blade/steel_feder_blade.json
+  pattern: ['NI', '#N']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_francisca_axe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/francisca_axe_blade/steel_francisca_axe_blade.json
+  pattern: ['II']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_french_halberd_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/french_halberd_blade/steel_french_halberd_blade.json
+  pattern: [' N ', 'P P']
+  key: {'N': {'item': 'overgeared:steel_nugget'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_gallowglass_axe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/gallowglass_axe_blade/steel_gallowglass_axe_blade.json
+  pattern: [' P', 'PP']
+  key: {'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_german_greatsword_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/german_greatsword_blade/steel_german_greatsword_blade.json
+  pattern: [' I ', 'I#I']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_goedendag_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/goedendag_blade/steel_goedendag_blade.json
+  pattern: ['I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_grand_falchion_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/grand_falchion_blade/steel_grand_falchion_blade.json
+  pattern: [' II', 'II ', 'I  ']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_hammer_spear_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/hammer_spear_blade/steel_hammer_spear_blade.json
+  pattern: ['SNS', 'S S']
+  key: {'N': {'item': 'overgeared:steel_nugget'}, 'S': {'item': 'magistuarmory:small_steel_plate'}}
+
+overgeared_epic_knights:steel_italian_poleaxe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/italian_poleaxe_blade/steel_italian_poleaxe_blade.json
+  pattern: ['PN ', '  I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_king_sword_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/king_sword_blade/steel_king_sword_blade.json
+  pattern: ['  I', 'GI ', '#G ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'G': {'tag': 'c:nuggets/gold'}, 'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_lance_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/lance_blade/steel_lance_blade.json
+  pattern: ['N']
+  key: {'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_long_seax_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/long_seax_blade/steel_long_seax_blade.json
+  pattern: ['  I', ' I ', 'I  ']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_longsword_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/longsword_blade/steel_longsword_blade.json
+  pattern: ['N', 'I', '#']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_maciejowski_messer_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/maciejowski_messer_blade/steel_maciejowski_messer_blade.json
+  pattern: [' NN', 'SS ']
+  key: {'N': {'item': 'overgeared:steel_nugget'}, 'S': {'item': 'magistuarmory:small_steel_plate'}}
+
+overgeared_epic_knights:steel_messer_sword_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/messer_sword_blade/steel_messer_sword_blade.json
+  pattern: ['IN', '# ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_military_fork_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/military_fork_blade/steel_military_fork_blade.json
+  pattern: ['INI']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_parrying_dagger_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/parrying_dagger_blade/steel_parrying_dagger_blade.json
+  pattern: ['NI', ' N']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_partisan_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/partisan_blade/steel_partisan_blade.json
+  pattern: ['NIN']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_rapier_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/rapier_blade/steel_rapier_blade.json
+  pattern: ['  N', 'NI ', '*N ']
+  key: {'*': {'item': 'overgeared_epic_knights:steel_stylet_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_rondel_dagger_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/rondel_dagger_blade/steel_rondel_dagger_blade.json
+  pattern: ['I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_round_mace_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/round_mace_blade/steel_round_mace_blade.json
+  pattern: [' IN', '  I', 'I  ']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_sabre_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/sabre_blade/steel_sabre_blade.json
+  pattern: [' N', ' I', 'N#']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_saxon_sword_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/saxon_sword_blade/steel_saxon_sword_blade.json
+  pattern: ['  N', ' # ', 'N  ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_scimitar_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/scimitar_blade/steel_scimitar_blade.json
+  pattern: ['IN', 'I ']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_scythe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/scythe_blade/steel_scythe_blade.json
+  pattern: ['III', '  I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_short_seax_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/short_seax_blade/steel_short_seax_blade.json
+  pattern: [' I', 'I ']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_short_spear_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/short_spear_blade/steel_short_spear_blade.json
+  pattern: ['I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_sickle_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/sickle_blade/steel_sickle_blade.json
+  pattern: ['NN', 'NI']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_sidesword_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/sidesword_blade/steel_sidesword_blade.json
+  pattern: ['  N', ' I ', '*  ']
+  key: {'*': {'item': 'overgeared_epic_knights:steel_stylet_blade'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_swiss_halberd_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/swiss_halberd_blade/steel_swiss_halberd_blade.json
+  pattern: ['PN ', 'P I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_swordbreaker_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/swordbreaker_blade/steel_swordbreaker_blade.json
+  pattern: [' N', '*N', 'NN']
+  key: {'*': {'item': 'overgeared_epic_knights:steel_stylet_blade'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:steel_two_handed_evening_star_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/two_handed_evening_star_blade/steel_two_handed_evening_star_blade.json
+  pattern: ['SIS', 'S S']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'S': {'item': 'magistuarmory:small_steel_plate'}}
+
+overgeared_epic_knights:steel_two_handed_messer_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/two_handed_messer_blade/steel_two_handed_messer_blade.json
+  pattern: [' SS', 'NSN']
+  key: {'N': {'item': 'overgeared:steel_nugget'}, 'S': {'item': 'magistuarmory:small_steel_plate'}}
+
+overgeared_epic_knights:steel_voulge_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/voulge_blade/steel_voulge_blade.json
+  pattern: ['PN ', 'P N']
+  key: {'N': {'item': 'overgeared:steel_nugget'}, 'P': {'item': 'overgeared:steel_plate'}}
+
+overgeared_epic_knights:steel_war_axe_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/war_axe_blade/steel_war_axe_blade.json
+  pattern: ['I ', 'II']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_war_hammer_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/war_hammer_blade/steel_war_hammer_blade.json
+  pattern: ['I ', ' I']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_welsh_guisarme_blade
+  file: data/overgeared_epic_knights/recipe/addon/forging/welsh_guisarme_blade/steel_welsh_guisarme_blade.json
+  pattern: [' IN', 'I N']
+  key: {'I': {'item': 'overgeared:heated_steel_ingot'}, 'N': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:copper_ahlspiess_blade
+  file: data/overgeared_epic_knights/recipe/forging/ahlspiess_blade/copper_ahlspiess_blade.json
+  pattern: ['  #', '## ', ' # ']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_ahlspiess_blade
+  file: data/overgeared_epic_knights/recipe/forging/ahlspiess_blade/gold_ahlspiess_blade.json
+  pattern: ['  #', '## ', ' # ']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_ahlspiess_blade
+  file: data/overgeared_epic_knights/recipe/forging/ahlspiess_blade/iron_ahlspiess_blade.json
+  pattern: ['  #', '## ', ' # ']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_ahlspiess_blade
+  file: data/overgeared_epic_knights/recipe/forging/ahlspiess_blade/steel_ahlspiess_blade.json
+  pattern: ['  #', '## ', ' # ']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_barbed_club_blade
+  file: data/overgeared_epic_knights/recipe/forging/barbed_club_blade/steel_barbed_club_blade.json
+  pattern: [' ac', 'aca', ' a ']
+  key: {'a': {'item': 'overgeared:steel_nugget'}, 'c': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:copper_bastardsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/bastardsword_blade/copper_bastardsword_blade.json
+  pattern: ['I', '#']
+  key: {'#': {'item': 'overgeared_epic_knights:copper_shortsword_blade'}, 'I': {'tag': 'c:ingots/copper'}}
+
+overgeared_epic_knights:gold_bastardsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/bastardsword_blade/gold_bastardsword_blade.json
+  pattern: ['I', '#']
+  key: {'#': {'item': 'overgeared_epic_knights:gold_shortsword_blade'}, 'I': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_bastardsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/bastardsword_blade/iron_bastardsword_blade.json
+  pattern: ['I', '#']
+  key: {'#': {'item': 'overgeared_epic_knights:iron_shortsword_blade'}, 'I': {'tag': 'c:ingots/iron'}}
+
+overgeared_epic_knights:steel_bastardsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/bastardsword_blade/steel_bastardsword_blade.json
+  pattern: ['I', '#']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'tag': 'c:ingots/steel'}}
+
+overgeared_epic_knights:steel_blacksmith_hammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/blacksmith_hammer_blade/steel_blacksmith_hammer_blade.json
+  pattern: ['###', '# #']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+magistuarmory:copper_buckler
+  file: data/overgeared_epic_knights/recipe/forging/buckler/copper_buckler.json
+  pattern: ['PPS', 'PP ']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:gold_buckler
+  file: data/overgeared_epic_knights/recipe/forging/buckler/gold_buckler.json
+  pattern: ['PPS', 'PP ']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:iron_buckler
+  file: data/overgeared_epic_knights/recipe/forging/buckler/iron_buckler.json
+  pattern: ['PPS', 'PP ']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:steel_buckler
+  file: data/overgeared_epic_knights/recipe/forging/buckler/steel_buckler.json
+  pattern: ['PPS', 'PP ']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+overgeared_epic_knights:copper_claymore_blade
+  file: data/overgeared_epic_knights/recipe/forging/claymore_blade/copper_claymore_blade.json
+  pattern: ['I#']
+  key: {'#': {'item': 'overgeared_epic_knights:copper_shortsword_blade'}, 'I': {'tag': 'c:ingots/copper'}}
+
+overgeared_epic_knights:gold_claymore_blade
+  file: data/overgeared_epic_knights/recipe/forging/claymore_blade/gold_claymore_blade.json
+  pattern: ['I#']
+  key: {'#': {'item': 'overgeared_epic_knights:gold_shortsword_blade'}, 'I': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_claymore_blade
+  file: data/overgeared_epic_knights/recipe/forging/claymore_blade/iron_claymore_blade.json
+  pattern: ['I#']
+  key: {'#': {'item': 'overgeared_epic_knights:iron_shortsword_blade'}, 'I': {'tag': 'c:ingots/iron'}}
+
+overgeared_epic_knights:steel_claymore_blade
+  file: data/overgeared_epic_knights/recipe/forging/claymore_blade/steel_claymore_blade.json
+  pattern: ['I#']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'tag': 'c:ingots/steel'}}
+
+overgeared_epic_knights:copper_concavehalberd_blade
+  file: data/overgeared_epic_knights/recipe/forging/concavehalberd_blade/copper_concavehalberd_blade.json
+  pattern: ['## ', '# #']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_concavehalberd_blade
+  file: data/overgeared_epic_knights/recipe/forging/concavehalberd_blade/gold_concavehalberd_blade.json
+  pattern: ['## ', '# #']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_concavehalberd_blade
+  file: data/overgeared_epic_knights/recipe/forging/concavehalberd_blade/iron_concavehalberd_blade.json
+  pattern: ['## ', '# #']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_concavehalberd_blade
+  file: data/overgeared_epic_knights/recipe/forging/concavehalberd_blade/steel_concavehalberd_blade.json
+  pattern: ['## ', '# #']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+magistuarmory:copper_ellipticalshield
+  file: data/overgeared_epic_knights/recipe/forging/ellipticalshield/copper_ellipticalshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'item': 'magistuarmory:wood_ellipticalshield'}}
+
+magistuarmory:gold_ellipticalshield
+  file: data/overgeared_epic_knights/recipe/forging/ellipticalshield/gold_ellipticalshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'item': 'magistuarmory:wood_ellipticalshield'}}
+
+magistuarmory:iron_ellipticalshield
+  file: data/overgeared_epic_knights/recipe/forging/ellipticalshield/iron_ellipticalshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'item': 'magistuarmory:wood_ellipticalshield'}}
+
+magistuarmory:steel_ellipticalshield
+  file: data/overgeared_epic_knights/recipe/forging/ellipticalshield/steel_ellipticalshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'item': 'magistuarmory:wood_ellipticalshield'}}
+
+overgeared_epic_knights:copper_estoc_blade
+  file: data/overgeared_epic_knights/recipe/forging/estoc_blade/copper_estoc_blade.json
+  pattern: [' I', '# ']
+  key: {'#': {'item': 'overgeared_epic_knights:copper_shortsword_blade'}, 'I': {'tag': 'c:ingots/copper'}}
+
+overgeared_epic_knights:gold_estoc_blade
+  file: data/overgeared_epic_knights/recipe/forging/estoc_blade/gold_estoc_blade.json
+  pattern: [' I', '# ']
+  key: {'#': {'item': 'overgeared_epic_knights:gold_shortsword_blade'}, 'I': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_estoc_blade
+  file: data/overgeared_epic_knights/recipe/forging/estoc_blade/iron_estoc_blade.json
+  pattern: [' I', '# ']
+  key: {'#': {'item': 'overgeared_epic_knights:iron_shortsword_blade'}, 'I': {'tag': 'c:ingots/iron'}}
+
+overgeared_epic_knights:steel_estoc_blade
+  file: data/overgeared_epic_knights/recipe/forging/estoc_blade/steel_estoc_blade.json
+  pattern: [' I', '# ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'tag': 'c:ingots/steel'}}
+
+overgeared_epic_knights:copper_guisarme_blade
+  file: data/overgeared_epic_knights/recipe/forging/guisarme_blade/copper_guisarme_blade.json
+  pattern: ['#I']
+  key: {'#': {'item': 'overgeared_epic_knights:copper_shortsword_blade'}, 'I': {'tag': 'c:ingots/copper'}}
+
+overgeared_epic_knights:gold_guisarme_blade
+  file: data/overgeared_epic_knights/recipe/forging/guisarme_blade/gold_guisarme_blade.json
+  pattern: ['#I']
+  key: {'#': {'item': 'overgeared_epic_knights:gold_shortsword_blade'}, 'I': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_guisarme_blade
+  file: data/overgeared_epic_knights/recipe/forging/guisarme_blade/iron_guisarme_blade.json
+  pattern: ['#I']
+  key: {'#': {'item': 'overgeared_epic_knights:iron_shortsword_blade'}, 'I': {'tag': 'c:ingots/iron'}}
+
+overgeared_epic_knights:steel_guisarme_blade
+  file: data/overgeared_epic_knights/recipe/forging/guisarme_blade/steel_guisarme_blade.json
+  pattern: ['#I']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:copper_heatershield
+  file: data/overgeared_epic_knights/recipe/forging/heatershield/copper_heatershield.json
+  pattern: [' p ', 'psp', ' p ']
+  key: {'p': {'item': 'overgeared:copper_plate'}, 's': {'item': 'magistuarmory:wood_heatershield'}}
+
+magistuarmory:gold_heatershield
+  file: data/overgeared_epic_knights/recipe/forging/heatershield/gold_heatershield.json
+  pattern: [' p ', 'psp', ' p ']
+  key: {'p': {'item': 'overgeared_epic_knights:gold_plate'}, 's': {'item': 'magistuarmory:wood_heatershield'}}
+
+magistuarmory:iron_heatershield
+  file: data/overgeared_epic_knights/recipe/forging/heatershield/iron_heatershield.json
+  pattern: [' p ', 'psp', ' p ']
+  key: {'p': {'item': 'overgeared:iron_plate'}, 's': {'item': 'magistuarmory:wood_heatershield'}}
+
+magistuarmory:steel_heatershield
+  file: data/overgeared_epic_knights/recipe/forging/heatershield/steel_heatershield.json
+  pattern: [' p ', 'psp', ' p ']
+  key: {'p': {'item': 'overgeared:steel_plate'}, 's': {'item': 'magistuarmory:wood_heatershield'}}
+
+overgeared_epic_knights:steel_heavy_crossbow_prodd
+  file: data/overgeared_epic_knights/recipe/forging/heavy_crossbow_prodd/steel_heavy_crossbow_prodd.json
+  pattern: ['###']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:copper_heavymace_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavymace_blade/copper_heavymace_blade.json
+  pattern: ['##', ' #']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_heavymace_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavymace_blade/gold_heavymace_blade.json
+  pattern: ['##', ' #']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_heavymace_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavymace_blade/iron_heavymace_blade.json
+  pattern: ['##', ' #']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_heavymace_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavymace_blade/steel_heavymace_blade.json
+  pattern: ['##', ' #']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:copper_heavywarhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavywarhammer_blade/copper_heavywarhammer_blade.json
+  pattern: ['## ', '# #', '#  ']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_heavywarhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavywarhammer_blade/gold_heavywarhammer_blade.json
+  pattern: ['## ', '# #', '#  ']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_heavywarhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavywarhammer_blade/iron_heavywarhammer_blade.json
+  pattern: ['## ', '# #', '#  ']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_heavywarhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/heavywarhammer_blade/steel_heavywarhammer_blade.json
+  pattern: ['## ', '# #', '#  ']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:copper_katzbalger_blade
+  file: data/overgeared_epic_knights/recipe/forging/katzbalger_blade/copper_katzbalger_blade.json
+  pattern: ['#', '#']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_katzbalger_blade
+  file: data/overgeared_epic_knights/recipe/forging/katzbalger_blade/gold_katzbalger_blade.json
+  pattern: ['#', '#']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_katzbalger_blade
+  file: data/overgeared_epic_knights/recipe/forging/katzbalger_blade/iron_katzbalger_blade.json
+  pattern: ['#', '#']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_katzbalger_blade
+  file: data/overgeared_epic_knights/recipe/forging/katzbalger_blade/steel_katzbalger_blade.json
+  pattern: ['#', '#']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+magistuarmory:copper_kiteshield
+  file: data/overgeared_epic_knights/recipe/forging/kiteshield/copper_kiteshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'item': 'magistuarmory:wood_kiteshield'}}
+
+magistuarmory:gold_kiteshield
+  file: data/overgeared_epic_knights/recipe/forging/kiteshield/gold_kiteshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'item': 'magistuarmory:wood_kiteshield'}}
+
+magistuarmory:iron_kiteshield
+  file: data/overgeared_epic_knights/recipe/forging/kiteshield/iron_kiteshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'item': 'magistuarmory:wood_kiteshield'}}
+
+magistuarmory:steel_kiteshield
+  file: data/overgeared_epic_knights/recipe/forging/kiteshield/steel_kiteshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'item': 'magistuarmory:wood_kiteshield'}}
+
+overgeared_epic_knights:copper_lochaberaxe_blade
+  file: data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/copper_lochaberaxe_blade.json
+  pattern: ['##', '# ']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_lochaberaxe_blade
+  file: data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/gold_lochaberaxe_blade.json
+  pattern: ['##', '# ']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_lochaberaxe_blade
+  file: data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/iron_lochaberaxe_blade.json
+  pattern: ['##', '# ']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_lochaberaxe_blade
+  file: data/overgeared_epic_knights/recipe/forging/lochaberaxe_blade/steel_lochaberaxe_blade.json
+  pattern: ['##', '# ']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:copper_lucernhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/lucernhammer_blade/copper_lucernhammer_blade.json
+  pattern: ['## ', '  #']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_lucernhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/lucernhammer_blade/gold_lucernhammer_blade.json
+  pattern: ['## ', '  #']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_lucernhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/lucernhammer_blade/iron_lucernhammer_blade.json
+  pattern: ['## ', '  #']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_lucernhammer_blade
+  file: data/overgeared_epic_knights/recipe/forging/lucernhammer_blade/steel_lucernhammer_blade.json
+  pattern: ['## ', '  #']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:iron_messer_sword_blade
+  file: data/overgeared_epic_knights/recipe/forging/messer_sword_blade/iron_messer_sword_blade.json
+  pattern: ['IN', 'B ']
+  key: {'B': {'item': 'overgeared_epic_knights:iron_shortsword_blade'}, 'I': {'item': 'overgeared:heated_iron_ingot'}, 'N': {'tag': 'c:nuggets/iron'}}
+
+overgeared_epic_knights:copper_morgenstern_blade
+  file: data/overgeared_epic_knights/recipe/forging/morgenstern_blade/copper_morgenstern_blade.json
+  pattern: [' # ', '# #']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_morgenstern_blade
+  file: data/overgeared_epic_knights/recipe/forging/morgenstern_blade/gold_morgenstern_blade.json
+  pattern: [' # ', '# #']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_morgenstern_blade
+  file: data/overgeared_epic_knights/recipe/forging/morgenstern_blade/iron_morgenstern_blade.json
+  pattern: [' # ', '# #']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_morgenstern_blade
+  file: data/overgeared_epic_knights/recipe/forging/morgenstern_blade/steel_morgenstern_blade.json
+  pattern: [' # ', '# #']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+magistuarmory:copper_pavese
+  file: data/overgeared_epic_knights/recipe/forging/pavese/copper_pavese.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'item': 'magistuarmory:wood_pavese'}}
+
+magistuarmory:gold_pavese
+  file: data/overgeared_epic_knights/recipe/forging/pavese/gold_pavese.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'item': 'magistuarmory:wood_pavese'}}
+
+magistuarmory:iron_pavese
+  file: data/overgeared_epic_knights/recipe/forging/pavese/iron_pavese.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'item': 'magistuarmory:wood_pavese'}}
+
+magistuarmory:steel_pavese
+  file: data/overgeared_epic_knights/recipe/forging/pavese/steel_pavese.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'item': 'magistuarmory:wood_pavese'}}
+
+overgeared_epic_knights:copper_pike_blade
+  file: data/overgeared_epic_knights/recipe/forging/pike_blade/copper_pike_blade.json
+  pattern: ['#']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_pike_blade
+  file: data/overgeared_epic_knights/recipe/forging/pike_blade/gold_pike_blade.json
+  pattern: ['#']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_pike_blade
+  file: data/overgeared_epic_knights/recipe/forging/pike_blade/iron_pike_blade.json
+  pattern: ['#']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_pike_blade
+  file: data/overgeared_epic_knights/recipe/forging/pike_blade/steel_pike_blade.json
+  pattern: ['#']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+overgeared_epic_knights:steel_pitchfork_blade
+  file: data/overgeared_epic_knights/recipe/forging/pitchfork_blade/steel_pitchfork_blade.json
+  pattern: ['###', '###', ' # ']
+  key: {'#': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:gold_plate
+  file: data/overgeared_epic_knights/recipe/forging/plate/gold_plate.json
+  pattern: ['#']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:tin_plate
+  file: data/overgeared_epic_knights/recipe/forging/plate/tin_plate.json
+  pattern: ['#']
+  key: {'#': {'tag': 'c:ingots/tin'}}
+
+magistuarmory:platemail_boots
+  file: data/overgeared_epic_knights/recipe/forging/platemail_boots.json
+  pattern: ['I I', 'L L', 'E E']
+  key: {'E': {'item': 'minecraft:leather'}, 'I': {'item': 'overgeared:heated_steel_ingot'}, 'L': {'tag': 'magistuarmory:leather_strips'}}
+
+magistuarmory:copper_rondache
+  file: data/overgeared_epic_knights/recipe/forging/rondache/copper_rondache.json
+  pattern: ['PPP', 'PSP', 'PPP']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'item': 'magistuarmory:wood_rondache'}}
+
+magistuarmory:gold_rondache
+  file: data/overgeared_epic_knights/recipe/forging/rondache/gold_rondache.json
+  pattern: ['PPP', 'PSP', 'PPP']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'item': 'magistuarmory:wood_rondache'}}
+
+magistuarmory:iron_rondache
+  file: data/overgeared_epic_knights/recipe/forging/rondache/iron_rondache.json
+  pattern: ['PPP', 'PSP', 'PPP']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'item': 'magistuarmory:wood_rondache'}}
+
+magistuarmory:steel_rondache
+  file: data/overgeared_epic_knights/recipe/forging/rondache/steel_rondache.json
+  pattern: ['PPP', 'PSP', 'PPP']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'item': 'magistuarmory:wood_rondache'}}
+
+magistuarmory:copper_roundshield
+  file: data/overgeared_epic_knights/recipe/forging/roundshield/copper_roundshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'item': 'magistuarmory:wood_roundshield'}}
+
+magistuarmory:gold_roundshield
+  file: data/overgeared_epic_knights/recipe/forging/roundshield/gold_roundshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'item': 'magistuarmory:wood_roundshield'}}
+
+magistuarmory:iron_roundshield
+  file: data/overgeared_epic_knights/recipe/forging/roundshield/iron_roundshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'item': 'magistuarmory:wood_roundshield'}}
+
+magistuarmory:steel_roundshield
+  file: data/overgeared_epic_knights/recipe/forging/roundshield/steel_roundshield.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'item': 'magistuarmory:wood_roundshield'}}
+
+overgeared_epic_knights:copper_shortsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/shortsword_blade/copper_shortsword_blade.json
+  pattern: [' #', '# ']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_shortsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/shortsword_blade/gold_shortsword_blade.json
+  pattern: [' #', '# ']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_shortsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/shortsword_blade/iron_shortsword_blade.json
+  pattern: [' #', '# ']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_shortsword_blade
+  file: data/overgeared_epic_knights/recipe/forging/shortsword_blade/steel_shortsword_blade.json
+  pattern: [' #', '# ']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+magistuarmory:small_steel_plate
+  file: data/overgeared_epic_knights/recipe/forging/small_steel_plate.json
+  pattern: ['##', '##', '##']
+  key: {'#': {'item': 'overgeared:steel_nugget'}}
+
+overgeared_epic_knights:copper_stylet_blade
+  file: data/overgeared_epic_knights/recipe/forging/stylet_blade/copper_stylet_blade.json
+  pattern: ['#']
+  key: {'#': {'item': 'overgeared:heated_copper_ingot'}}
+
+overgeared_epic_knights:gold_stylet_blade
+  file: data/overgeared_epic_knights/recipe/forging/stylet_blade/gold_stylet_blade.json
+  pattern: ['#']
+  key: {'#': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_stylet_blade
+  file: data/overgeared_epic_knights/recipe/forging/stylet_blade/iron_stylet_blade.json
+  pattern: ['#']
+  key: {'#': {'item': 'overgeared:heated_iron_ingot'}}
+
+overgeared_epic_knights:steel_stylet_blade
+  file: data/overgeared_epic_knights/recipe/forging/stylet_blade/steel_stylet_blade.json
+  pattern: ['#']
+  key: {'#': {'item': 'overgeared:heated_steel_ingot'}}
+
+magistuarmory:copper_target
+  file: data/overgeared_epic_knights/recipe/forging/target/copper_target.json
+  pattern: ['PP ', 'PPS']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:gold_target
+  file: data/overgeared_epic_knights/recipe/forging/target/gold_target.json
+  pattern: ['PP ', 'PPS']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:iron_target
+  file: data/overgeared_epic_knights/recipe/forging/target/iron_target.json
+  pattern: ['PP ', 'PPS']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:steel_target
+  file: data/overgeared_epic_knights/recipe/forging/target/steel_target.json
+  pattern: ['PP ', 'PPS']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'tag': 'c:ingots/steel'}}
+
+magistuarmory:copper_tartsche
+  file: data/overgeared_epic_knights/recipe/forging/tartsche/copper_tartsche.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:copper_plate'}, 'S': {'item': 'magistuarmory:wood_tartsche'}}
+
+magistuarmory:gold_tartsche
+  file: data/overgeared_epic_knights/recipe/forging/tartsche/gold_tartsche.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared_epic_knights:gold_plate'}, 'S': {'item': 'magistuarmory:wood_tartsche'}}
+
+magistuarmory:iron_tartsche
+  file: data/overgeared_epic_knights/recipe/forging/tartsche/iron_tartsche.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:iron_plate'}, 'S': {'item': 'magistuarmory:wood_tartsche'}}
+
+magistuarmory:steel_tartsche
+  file: data/overgeared_epic_knights/recipe/forging/tartsche/steel_tartsche.json
+  pattern: [' P ', 'PSP', ' P ']
+  key: {'P': {'item': 'overgeared:steel_plate'}, 'S': {'item': 'magistuarmory:wood_tartsche'}}
+
+overgeared_epic_knights:copper_zweihander_blade
+  file: data/overgeared_epic_knights/recipe/forging/zweihander_blade/copper_zweihander_blade.json
+  pattern: ['  I', 'I# ', ' I ']
+  key: {'#': {'item': 'overgeared_epic_knights:copper_shortsword_blade'}, 'I': {'tag': 'c:ingots/copper'}}
+
+overgeared_epic_knights:gold_zweihander_blade
+  file: data/overgeared_epic_knights/recipe/forging/zweihander_blade/gold_zweihander_blade.json
+  pattern: ['  I', 'I# ', ' I ']
+  key: {'#': {'item': 'overgeared_epic_knights:gold_shortsword_blade'}, 'I': {'tag': 'c:ingots/gold'}}
+
+overgeared_epic_knights:iron_zweihander_blade
+  file: data/overgeared_epic_knights/recipe/forging/zweihander_blade/iron_zweihander_blade.json
+  pattern: ['  I', 'I# ', ' I ']
+  key: {'#': {'item': 'overgeared_epic_knights:iron_shortsword_blade'}, 'I': {'tag': 'c:ingots/iron'}}
+
+overgeared_epic_knights:steel_zweihander_blade
+  file: data/overgeared_epic_knights/recipe/forging/zweihander_blade/steel_zweihander_blade.json
+  pattern: ['  I', 'I# ', ' I ']
+  key: {'#': {'item': 'overgeared_epic_knights:steel_shortsword_blade'}, 'I': {'tag': 'c:ingots/steel'}}
+

@@ -1,0 +1,984 @@
+============================== create ==============================
+data/create/advancement/andesite_alloy.json
+  Parent: create:root
+  Icon: {'count': 1, 'id': 'create:andesite_alloy'}
+  Title: {'translate': 'advancement.create.andesite_alloy'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:andesite_alloy'}]}
+data/create/advancement/andesite_casing.json
+  Parent: create:andesite_alloy
+  Icon: {'count': 1, 'id': 'create:andesite_casing'}
+  Title: {'translate': 'advancement.create.andesite_casing'}
+  Criteria: ['0']
+    [0] trigger=create:andesite_casing_builtin conditions={}
+data/create/advancement/anvil_plough.json
+  Parent: create:cart_pickup
+  Icon: {'count': 1, 'id': 'minecraft:chipped_anvil'}
+  Title: {'translate': 'advancement.create.anvil_plough'}
+  Criteria: ['0']
+    [0] trigger=create:anvil_plough_builtin conditions={}
+data/create/advancement/arm_blaze_burner.json
+  Parent: create:linked_controller
+  Icon: {'count': 1, 'id': 'create:blaze_burner'}
+  Title: {'translate': 'advancement.create.arm_blaze_burner'}
+  Criteria: ['0']
+    [0] trigger=create:arm_blaze_burner_builtin conditions={}
+data/create/advancement/arm_many_targets.json
+  Parent: create:crusher_maxed_0000
+  Icon: {'count': 1, 'id': 'create:mechanical_arm'}
+  Title: {'translate': 'advancement.create.arm_many_targets'}
+  Criteria: ['0']
+    [0] trigger=create:arm_many_targets_builtin conditions={}
+data/create/advancement/backtank.json
+  Parent: create:steam_whistle
+  Icon: {'count': 1, 'id': 'create:copper_backtank'}
+  Title: {'translate': 'advancement.create.backtank'}
+  Criteria: ['0']
+    [0] trigger=create:backtank_builtin conditions={}
+data/create/advancement/belt.json
+  Parent: create:compacting
+  Icon: {'count': 1, 'id': 'create:belt_connector'}
+  Title: {'translate': 'advancement.create.belt'}
+  Criteria: ['0']
+    [0] trigger=create:belt_builtin conditions={}
+data/create/advancement/belt_funnel_kiss.json
+  Parent: create:mechanical_mixer
+  Icon: {'count': 1, 'id': 'create:brass_funnel'}
+  Title: {'translate': 'advancement.create.belt_funnel_kiss'}
+  Criteria: ['0']
+    [0] trigger=create:belt_funnel_kiss_builtin conditions={}
+data/create/advancement/brass.json
+  Parent: create:diving_suit
+  Icon: {'count': 1, 'id': 'create:brass_ingot'}
+  Title: {'translate': 'advancement.create.brass'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:brass_ingot'}]}
+data/create/advancement/brass_casing.json
+  Parent: create:brass
+  Icon: {'count': 1, 'id': 'create:brass_casing'}
+  Title: {'translate': 'advancement.create.brass_casing'}
+  Criteria: ['0']
+    [0] trigger=create:brass_casing_builtin conditions={}
+data/create/advancement/burner.json
+  Parent: create:mechanical_mixer
+  Icon: {'count': 1, 'id': 'create:blaze_burner'}
+  Title: {'translate': 'advancement.create.burner'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:blaze_burner'}]}
+data/create/advancement/cardboard.json
+  Parent: create:mechanical_mixer
+  Icon: {'count': 1, 'id': 'create:cardboard'}
+  Title: {'translate': 'advancement.create.cardboard'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:cardboard'}]}
+data/create/advancement/cardboard_armor.json
+  Parent: create:factory_gauge
+  Icon: {'count': 1, 'id': 'create:cardboard_chestplate'}
+  Title: {'translate': 'advancement.create.cardboard_armor'}
+  Criteria: ['0']
+    [0] trigger=create:cardboard_armor_builtin conditions={}
+data/create/advancement/cardboard_armor_trim.json
+  Parent: create:cardboard_armor
+  Icon: {'components': {'minecraft:trim': {'material': 'minecraft:diamond', 'pattern': 'minecraft:sentry'}}, 'count': 1, 'id': 'create:cardboard_chestplate'}
+  Title: {'translate': 'advancement.create.cardboard_armor_trim'}
+  Criteria: ['0']
+    [0] trigger=create:cardboard_armor_trim_builtin conditions={}
+data/create/advancement/cart_pickup.json
+  Parent: create:pulley_maxed
+  Icon: {'count': 1, 'id': 'create:chest_minecart_contraption'}
+  Title: {'translate': 'advancement.create.cart_pickup'}
+  Criteria: ['0']
+    [0] trigger=create:cart_pickup_builtin conditions={}
+data/create/advancement/chained_drain.json
+  Parent: create:backtank
+  Icon: {'count': 1, 'id': 'create:item_drain'}
+  Title: {'translate': 'advancement.create.chained_drain'}
+  Criteria: ['0']
+    [0] trigger=create:chained_drain_builtin conditions={}
+data/create/advancement/chocolate_bucket.json
+  Parent: create:hose_pulley
+  Icon: {'count': 1, 'id': 'create:chocolate_bucket'}
+  Title: {'translate': 'advancement.create.chocolate_bucket'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:chocolate_bucket'}]}
+data/create/advancement/chute.json
+  Parent: create:funnel
+  Icon: {'count': 1, 'id': 'create:chute'}
+  Title: {'translate': 'advancement.create.chute'}
+  Criteria: ['0']
+    [0] trigger=create:chute_builtin conditions={}
+data/create/advancement/clockwork_bearing.json
+  Parent: create:haunted_bell
+  Icon: {'count': 1, 'id': 'create:clockwork_bearing'}
+  Title: {'translate': 'advancement.create.clockwork_bearing'}
+  Criteria: ['0']
+    [0] trigger=create:clockwork_bearing_builtin conditions={}
+data/create/advancement/compacting.json
+  Parent: create:saw_processing
+  Icon: {'count': 1, 'id': 'minecraft:iron_block'}
+  Title: {'translate': 'advancement.create.compacting'}
+  Criteria: ['0']
+    [0] trigger=create:compacting_builtin conditions={}
+data/create/advancement/conductor.json
+  Parent: create:train
+  Icon: {'count': 1, 'id': 'create:schedule'}
+  Title: {'translate': 'advancement.create.conductor'}
+  Criteria: ['0']
+    [0] trigger=create:conductor_builtin conditions={}
+data/create/advancement/contraption_actors.json
+  Parent: create:super_glue
+  Icon: {'count': 1, 'id': 'create:mechanical_harvester'}
+  Title: {'translate': 'advancement.create.contraption_actors'}
+  Criteria: ['0']
+    [0] trigger=create:contraption_actors_builtin conditions={}
+data/create/advancement/copper.json
+  Parent: create:burner
+  Icon: {'count': 1, 'id': 'minecraft:copper_ingot'}
+  Title: {'translate': 'advancement.create.copper'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'minecraft:copper_ingot'}]}
+data/create/advancement/copper_casing.json
+  Parent: create:copper
+  Icon: {'count': 1, 'id': 'create:copper_casing'}
+  Title: {'translate': 'advancement.create.copper_casing'}
+  Criteria: ['0']
+    [0] trigger=create:copper_casing_builtin conditions={}
+data/create/advancement/crafter_lazy_000.json
+  Parent: create:mechanical_crafter
+  Icon: {'count': 1, 'id': 'create:mechanical_crafter'}
+  Title: {'translate': 'advancement.create.crafter_lazy_000'}
+  Criteria: ['0']
+    [0] trigger=create:crafter_lazy_000_builtin conditions={}
+data/create/advancement/cross_streams.json
+  Parent: create:backtank
+  Icon: {'count': 1, 'id': 'minecraft:cobblestone'}
+  Title: {'translate': 'advancement.create.cross_streams'}
+  Criteria: ['0']
+    [0] trigger=create:cross_streams_builtin conditions={}
+data/create/advancement/crusher_maxed_0000.json
+  Parent: create:brass
+  Icon: {'count': 1, 'id': 'create:crushing_wheel'}
+  Title: {'translate': 'advancement.create.crusher_maxed_0000'}
+  Criteria: ['0']
+    [0] trigger=create:crusher_maxed_0000_builtin conditions={}
+data/create/advancement/crushing_wheel.json
+  Parent: create:mechanical_crafter
+  Icon: {'count': 1, 'id': 'create:crushing_wheel'}
+  Title: {'translate': 'advancement.create.crushing_wheel'}
+  Criteria: ['0']
+    [0] trigger=create:crushing_wheel_builtin conditions={}
+data/create/advancement/cuckoo_clock.json
+  Parent: create:stressometer
+  Icon: {'count': 1, 'id': 'create:cuckoo_clock'}
+  Title: {'translate': 'advancement.create.cuckoo_clock'}
+  Criteria: ['0']
+    [0] trigger=create:cuckoo_clock_builtin conditions={}
+data/create/advancement/deployer.json
+  Parent: create:rose_quartz
+  Icon: {'count': 1, 'id': 'create:deployer'}
+  Title: {'translate': 'advancement.create.deployer'}
+  Criteria: ['0']
+    [0] trigger=create:deployer_builtin conditions={}
+data/create/advancement/display_board_0.json
+  Parent: create:track_signal
+  Icon: {'count': 1, 'id': 'create:display_board'}
+  Title: {'translate': 'advancement.create.display_board_0'}
+  Criteria: ['0']
+    [0] trigger=create:display_board_0_builtin conditions={}
+data/create/advancement/display_link.json
+  Parent: create:clockwork_bearing
+  Icon: {'count': 1, 'id': 'create:display_link'}
+  Title: {'translate': 'advancement.create.display_link'}
+  Criteria: ['0']
+    [0] trigger=create:display_link_builtin conditions={}
+data/create/advancement/diving_suit.json
+  Parent: create:backtank
+  Icon: {'count': 1, 'id': 'create:copper_diving_helmet'}
+  Title: {'translate': 'advancement.create.diving_suit'}
+  Criteria: ['0']
+    [0] trigger=create:diving_suit_builtin conditions={}
+data/create/advancement/diving_suit_lava.json
+  Parent: create:foods
+  Icon: {'count': 1, 'id': 'create:netherite_diving_helmet'}
+  Title: {'translate': 'advancement.create.diving_suit_lava'}
+  Criteria: ['0']
+    [0] trigger=create:diving_suit_lava_builtin conditions={}
+data/create/advancement/drain.json
+  Parent: create:spout
+  Icon: {'count': 1, 'id': 'create:item_drain'}
+  Title: {'translate': 'advancement.create.drain'}
+  Criteria: ['0']
+    [0] trigger=create:drain_builtin conditions={}
+data/create/advancement/ejector_maxed.json
+  Parent: create:windmill_maxed
+  Icon: {'count': 1, 'id': 'create:weighted_ejector'}
+  Title: {'translate': 'advancement.create.ejector_maxed'}
+  Criteria: ['0']
+    [0] trigger=create:ejector_maxed_builtin conditions={}
+data/create/advancement/encased_fan.json
+  Parent: create:mechanical_press
+  Icon: {'count': 1, 'id': 'create:encased_fan'}
+  Title: {'translate': 'advancement.create.encased_fan'}
+  Criteria: ['0']
+    [0] trigger=create:encased_fan_builtin conditions={}
+data/create/advancement/extendo_grip.json
+  Parent: create:potato_cannon
+  Icon: {'count': 1, 'id': 'create:extendo_grip'}
+  Title: {'translate': 'advancement.create.extendo_grip'}
+  Criteria: ['0']
+    [0] trigger=create:extendo_grip_builtin conditions={}
+data/create/advancement/extendo_grip_dual.json
+  Parent: create:mechanical_crafter
+  Icon: {'count': 1, 'id': 'create:extendo_grip'}
+  Title: {'translate': 'advancement.create.extendo_grip_dual'}
+  Criteria: ['0']
+    [0] trigger=create:extendo_grip_dual_builtin conditions={}
+data/create/advancement/factory_gauge.json
+  Parent: create:table_cloth_shop
+  Icon: {'count': 1, 'id': 'create:factory_gauge'}
+  Title: {'translate': 'advancement.create.factory_gauge'}
+  Criteria: ['0']
+    [0] trigger=create:factory_gauge_builtin conditions={}
+data/create/advancement/fan_processing.json
+  Parent: create:encased_fan
+  Icon: {'count': 1, 'id': 'create:propeller'}
+  Title: {'translate': 'advancement.create.fan_processing'}
+  Criteria: ['0']
+    [0] trigger=create:fan_processing_builtin conditions={}
+data/create/advancement/fist_bump.json
+  Parent: create:mechanical_crafter
+  Icon: {'count': 1, 'id': 'create:deployer'}
+  Title: {'translate': 'advancement.create.fist_bump'}
+  Criteria: ['0']
+    [0] trigger=create:fist_bump_builtin conditions={}
+data/create/advancement/foods.json
+  Parent: create:steam_engine_maxed
+  Icon: {'count': 1, 'id': 'create:chocolate_glazed_berries'}
+  Title: {'translate': 'advancement.create.foods'}
+  Criteria: ['0']
+    [0] trigger=create:foods_builtin conditions={}
+data/create/advancement/frogport.json
+  Parent: create:stock_ticker
+  Icon: {'count': 1, 'id': 'create:package_frogport'}
+  Title: {'translate': 'advancement.create.frogport'}
+  Criteria: ['0']
+    [0] trigger=create:frogport_builtin conditions={}
+data/create/advancement/funnel.json
+  Parent: create:belt
+  Icon: {'count': 1, 'id': 'create:andesite_funnel'}
+  Title: {'translate': 'advancement.create.funnel'}
+  Criteria: ['0']
+    [0] trigger=create:funnel_builtin conditions={}
+data/create/advancement/glass_pipe.json
+  Parent: create:mechanical_pump_0
+  Icon: {'count': 1, 'id': 'create:fluid_pipe'}
+  Title: {'translate': 'advancement.create.glass_pipe'}
+  Criteria: ['0']
+    [0] trigger=create:glass_pipe_builtin conditions={}
+data/create/advancement/hand_crank_000.json
+  Parent: create:mechanical_mixer
+  Icon: {'count': 1, 'id': 'create:hand_crank'}
+  Title: {'translate': 'advancement.create.hand_crank_000'}
+  Criteria: ['0']
+    [0] trigger=create:hand_crank_000_builtin conditions={}
+data/create/advancement/haunted_bell.json
+  Parent: create:brass
+  Icon: {'count': 1, 'id': 'create:haunted_bell'}
+  Title: {'translate': 'advancement.create.haunted_bell'}
+  Criteria: ['0']
+    [0] trigger=create:haunted_bell_builtin conditions={}
+data/create/advancement/honey_drain.json
+  Parent: create:chocolate_bucket
+  Icon: {'count': 1, 'id': 'minecraft:beehive'}
+  Title: {'translate': 'advancement.create.honey_drain'}
+  Criteria: ['0']
+    [0] trigger=create:honey_drain_builtin conditions={}
+data/create/advancement/hose_pulley.json
+  Parent: create:water_supply
+  Icon: {'count': 1, 'id': 'create:hose_pulley'}
+  Title: {'translate': 'advancement.create.hose_pulley'}
+  Criteria: ['0']
+    [0] trigger=create:hose_pulley_builtin conditions={}
+data/create/advancement/hose_pulley_lava.json
+  Parent: create:copper
+  Icon: {'count': 1, 'id': 'create:hose_pulley'}
+  Title: {'translate': 'advancement.create.hose_pulley_lava'}
+  Criteria: ['0']
+    [0] trigger=create:hose_pulley_lava_builtin conditions={}
+data/create/advancement/lava_wheel_00000.json
+  Parent: create:mechanical_mixer
+  Icon: {'count': 1, 'id': 'create:water_wheel'}
+  Title: {'translate': 'advancement.create.lava_wheel_00000'}
+  Criteria: ['0']
+    [0] trigger=create:lava_wheel_00000_builtin conditions={}
+data/create/advancement/linked_controller.json
+  Parent: create:extendo_grip
+  Icon: {'count': 1, 'id': 'create:linked_controller'}
+  Title: {'translate': 'advancement.create.linked_controller'}
+  Criteria: ['0']
+    [0] trigger=create:linked_controller_builtin conditions={}
+data/create/advancement/long_train.json
+  Parent: create:track_crafting_factory
+  Icon: {'count': 1, 'id': 'minecraft:minecart'}
+  Title: {'translate': 'advancement.create.long_train'}
+  Criteria: ['0']
+    [0] trigger=create:long_train_builtin conditions={}
+data/create/advancement/long_travel.json
+  Parent: create:long_train
+  Icon: {'count': 1, 'id': 'create:green_seat'}
+  Title: {'translate': 'advancement.create.long_travel'}
+  Criteria: ['0']
+    [0] trigger=create:long_travel_builtin conditions={}
+data/create/advancement/mechanical_arm.json
+  Parent: create:speed_controller
+  Icon: {'count': 1, 'id': 'create:mechanical_arm'}
+  Title: {'translate': 'advancement.create.mechanical_arm'}
+  Criteria: ['0']
+    [0] trigger=create:mechanical_arm_builtin conditions={}
+data/create/advancement/mechanical_crafter.json
+  Parent: create:mechanical_arm
+  Icon: {'count': 1, 'id': 'create:mechanical_crafter'}
+  Title: {'translate': 'advancement.create.mechanical_crafter'}
+  Criteria: ['0']
+    [0] trigger=create:mechanical_crafter_builtin conditions={}
+data/create/advancement/mechanical_mixer.json
+  Parent: create:chute
+  Icon: {'count': 1, 'id': 'create:mechanical_mixer'}
+  Title: {'translate': 'advancement.create.mechanical_mixer'}
+  Criteria: ['0']
+    [0] trigger=create:mechanical_mixer_builtin conditions={}
+data/create/advancement/mechanical_press.json
+  Parent: create:andesite_casing
+  Icon: {'count': 1, 'id': 'create:mechanical_press'}
+  Title: {'translate': 'advancement.create.mechanical_press'}
+  Criteria: ['0']
+    [0] trigger=create:mechanical_press_builtin conditions={}
+data/create/advancement/mechanical_pump_0.json
+  Parent: create:copper
+  Icon: {'count': 1, 'id': 'create:mechanical_pump'}
+  Title: {'translate': 'advancement.create.mechanical_pump_0'}
+  Criteria: ['0']
+    [0] trigger=create:mechanical_pump_0_builtin conditions={}
+data/create/advancement/millstone.json
+  Parent: create:shifting_gears
+  Icon: {'count': 1, 'id': 'create:millstone'}
+  Title: {'translate': 'advancement.create.millstone'}
+  Criteria: ['0']
+    [0] trigger=create:millstone_builtin conditions={}
+data/create/advancement/musical_arm.json
+  Parent: create:mechanical_crafter
+  Icon: {'count': 1, 'id': 'minecraft:jukebox'}
+  Title: {'translate': 'advancement.create.musical_arm'}
+  Criteria: ['0']
+    [0] trigger=create:musical_arm_builtin conditions={}
+data/create/advancement/package_chute_throw.json
+  Parent: create:cardboard_armor
+  Icon: {'count': 1, 'id': 'create:cardboard_package_12x12'}
+  Title: {'translate': 'advancement.create.package_chute_throw'}
+  Criteria: ['0']
+    [0] trigger=create:package_chute_throw_builtin conditions={}
+data/create/advancement/packager.json
+  Parent: create:cardboard
+  Icon: {'count': 1, 'id': 'create:packager'}
+  Title: {'translate': 'advancement.create.packager'}
+  Criteria: ['0']
+    [0] trigger=create:packager_builtin conditions={}
+data/create/advancement/pipe_organ.json
+  Parent: create:backtank
+  Icon: {'count': 1, 'id': 'create:steam_whistle'}
+  Title: {'translate': 'advancement.create.pipe_organ'}
+  Criteria: ['0']
+    [0] trigger=create:pipe_organ_builtin conditions={}
+data/create/advancement/portable_storage_interface.json
+  Parent: create:contraption_actors
+  Icon: {'count': 1, 'id': 'create:portable_storage_interface'}
+  Title: {'translate': 'advancement.create.portable_storage_interface'}
+  Criteria: ['0']
+    [0] trigger=create:portable_storage_interface_builtin conditions={}
+data/create/advancement/potato_cannon.json
+  Parent: create:display_link
+  Icon: {'count': 1, 'id': 'create:potato_cannon'}
+  Title: {'translate': 'advancement.create.potato_cannon'}
+  Criteria: ['0']
+    [0] trigger=create:potato_cannon_builtin conditions={}
+data/create/advancement/potato_cannon_collide.json
+  Parent: create:arm_many_targets
+  Icon: {'count': 1, 'id': 'minecraft:carrot'}
+  Title: {'translate': 'advancement.create.potato_cannon_collide'}
+  Criteria: ['0']
+    [0] trigger=create:potato_cannon_collide_builtin conditions={}
+data/create/advancement/precision_mechanism.json
+  Parent: create:deployer
+  Icon: {'count': 1, 'id': 'create:precision_mechanism'}
+  Title: {'translate': 'advancement.create.precision_mechanism'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:precision_mechanism'}]}
+data/create/advancement/pulley_maxed.json
+  Parent: create:ejector_maxed
+  Icon: {'count': 1, 'id': 'create:rope_pulley'}
+  Title: {'translate': 'advancement.create.pulley_maxed'}
+  Criteria: ['0']
+    [0] trigger=create:pulley_maxed_builtin conditions={}
+data/create/advancement/red_signal.json
+  Parent: create:track_signal
+  Icon: {'count': 1, 'id': 'create:track_signal'}
+  Title: {'translate': 'advancement.create.red_signal'}
+  Criteria: ['0']
+    [0] trigger=create:red_signal_builtin conditions={}
+data/create/advancement/root.json
+  Parent: ROOT
+  Icon: {'count': 1, 'id': 'create:brass_hand'}
+  Title: {'translate': 'advancement.create.root'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={}
+data/create/advancement/rose_quartz.json
+  Parent: create:brass_casing
+  Icon: {'count': 1, 'id': 'create:polished_rose_quartz'}
+  Title: {'translate': 'advancement.create.rose_quartz'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:polished_rose_quartz'}]}
+data/create/advancement/saw_processing.json
+  Parent: create:fan_processing
+  Icon: {'count': 1, 'id': 'create:mechanical_saw'}
+  Title: {'translate': 'advancement.create.saw_processing'}
+  Criteria: ['0']
+    [0] trigger=create:saw_processing_builtin conditions={}
+data/create/advancement/self_deploying.json
+  Parent: create:potato_cannon_collide
+  Icon: {'count': 1, 'id': 'minecraft:rail'}
+  Title: {'translate': 'advancement.create.self_deploying'}
+  Criteria: ['0']
+    [0] trigger=create:self_deploying_builtin conditions={}
+data/create/advancement/shifting_gears.json
+  Parent: create:windmill
+  Icon: {'count': 1, 'id': 'create:cogwheel'}
+  Title: {'translate': 'advancement.create.shifting_gears'}
+  Criteria: ['0']
+    [0] trigger=create:shifting_gears_builtin conditions={}
+data/create/advancement/speed_controller.json
+  Parent: create:precision_mechanism
+  Icon: {'count': 1, 'id': 'create:rotation_speed_controller'}
+  Title: {'translate': 'advancement.create.speed_controller'}
+  Criteria: ['0']
+    [0] trigger=create:speed_controller_builtin conditions={}
+data/create/advancement/spout.json
+  Parent: create:copper_casing
+  Icon: {'count': 1, 'id': 'create:spout'}
+  Title: {'translate': 'advancement.create.spout'}
+  Criteria: ['0']
+    [0] trigger=create:spout_builtin conditions={}
+data/create/advancement/steam_engine.json
+  Parent: create:drain
+  Icon: {'count': 1, 'id': 'create:steam_engine'}
+  Title: {'translate': 'advancement.create.steam_engine'}
+  Criteria: ['0']
+    [0] trigger=create:steam_engine_builtin conditions={}
+data/create/advancement/steam_engine_maxed.json
+  Parent: create:hose_pulley_lava
+  Icon: {'count': 1, 'id': 'create:steam_engine'}
+  Title: {'translate': 'advancement.create.steam_engine_maxed'}
+  Criteria: ['0']
+    [0] trigger=create:steam_engine_maxed_builtin conditions={}
+data/create/advancement/steam_whistle.json
+  Parent: create:steam_engine
+  Icon: {'count': 1, 'id': 'create:steam_whistle'}
+  Title: {'translate': 'advancement.create.steam_whistle'}
+  Criteria: ['0']
+    [0] trigger=create:steam_whistle_builtin conditions={}
+data/create/advancement/stock_ticker.json
+  Parent: create:packager
+  Icon: {'count': 1, 'id': 'create:stock_ticker'}
+  Title: {'translate': 'advancement.create.stock_ticker'}
+  Criteria: ['0']
+    [0] trigger=create:stock_ticker_builtin conditions={}
+data/create/advancement/stressometer.json
+  Parent: create:wrench_goggles
+  Icon: {'count': 1, 'id': 'create:stressometer'}
+  Title: {'translate': 'advancement.create.stressometer'}
+  Criteria: ['0']
+    [0] trigger=create:stressometer_builtin conditions={}
+data/create/advancement/stressometer_maxed.json
+  Parent: create:mechanical_mixer
+  Icon: {'count': 1, 'id': 'create:stressometer'}
+  Title: {'translate': 'advancement.create.stressometer_maxed'}
+  Criteria: ['0']
+    [0] trigger=create:stressometer_maxed_builtin conditions={}
+data/create/advancement/sturdy_sheet.json
+  Parent: create:crushing_wheel
+  Icon: {'count': 1, 'id': 'create:sturdy_sheet'}
+  Title: {'translate': 'advancement.create.sturdy_sheet'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:sturdy_sheet'}]}
+data/create/advancement/super_glue.json
+  Parent: create:millstone
+  Icon: {'count': 1, 'id': 'create:super_glue'}
+  Title: {'translate': 'advancement.create.super_glue'}
+  Criteria: ['0']
+    [0] trigger=create:super_glue_builtin conditions={}
+data/create/advancement/table_cloth_shop.json
+  Parent: create:frogport
+  Icon: {'count': 1, 'id': 'create:red_table_cloth'}
+  Title: {'translate': 'advancement.create.table_cloth_shop'}
+  Criteria: ['0']
+    [0] trigger=create:table_cloth_shop_builtin conditions={}
+data/create/advancement/track_0.json
+  Parent: create:sturdy_sheet
+  Icon: {'count': 1, 'id': 'create:track'}
+  Title: {'translate': 'advancement.create.track_0'}
+  Criteria: ['0']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': '#create:tracks'}]}
+data/create/advancement/track_crafting_factory.json
+  Parent: create:sturdy_sheet
+  Icon: {'count': 1, 'id': 'create:mechanical_press'}
+  Title: {'translate': 'advancement.create.track_crafting_factory'}
+  Criteria: ['0']
+    [0] trigger=create:track_crafting_factory_builtin conditions={}
+data/create/advancement/track_signal.json
+  Parent: create:conductor
+  Icon: {'count': 1, 'id': 'create:track_signal'}
+  Title: {'translate': 'advancement.create.track_signal'}
+  Criteria: ['0']
+    [0] trigger=create:track_signal_builtin conditions={}
+data/create/advancement/train.json
+  Parent: create:train_casing_00
+  Icon: {'count': 1, 'id': 'create:track_station'}
+  Title: {'translate': 'advancement.create.train'}
+  Criteria: ['0']
+    [0] trigger=create:train_builtin conditions={}
+data/create/advancement/train_casing_00.json
+  Parent: create:sturdy_sheet
+  Icon: {'count': 1, 'id': 'create:railway_casing'}
+  Title: {'translate': 'advancement.create.train_casing_00'}
+  Criteria: ['0']
+    [0] trigger=create:train_casing_00_builtin conditions={}
+data/create/advancement/train_crash.json
+  Parent: create:track_signal
+  Icon: {'count': 1, 'id': 'create:incomplete_track'}
+  Title: {'translate': 'advancement.create.train_crash'}
+  Criteria: ['0']
+    [0] trigger=create:train_crash_builtin conditions={}
+data/create/advancement/train_crash_backwards.json
+  Parent: create:track_signal
+  Icon: {'count': 1, 'id': 'create:incomplete_track'}
+  Title: {'translate': 'advancement.create.train_crash_backwards'}
+  Criteria: ['0']
+    [0] trigger=create:train_crash_backwards_builtin conditions={}
+data/create/advancement/train_portal.json
+  Parent: create:train_whistle
+  Icon: {'count': 1, 'id': 'minecraft:amethyst_block'}
+  Title: {'translate': 'advancement.create.train_portal'}
+  Criteria: ['0']
+    [0] trigger=create:train_portal_builtin conditions={}
+data/create/advancement/train_roadkill.json
+  Parent: create:track_signal
+  Icon: {'count': 1, 'id': 'minecraft:diamond_sword'}
+  Title: {'translate': 'advancement.create.train_roadkill'}
+  Criteria: ['0']
+    [0] trigger=create:train_roadkill_builtin conditions={}
+data/create/advancement/train_whistle.json
+  Parent: create:track_0
+  Icon: {'count': 1, 'id': 'create:steam_whistle'}
+  Title: {'translate': 'advancement.create.train_whistle'}
+  Criteria: ['0']
+    [0] trigger=create:train_whistle_builtin conditions={}
+data/create/advancement/water_supply.json
+  Parent: create:glass_pipe
+  Icon: {'count': 1, 'id': 'minecraft:water_bucket'}
+  Title: {'translate': 'advancement.create.water_supply'}
+  Criteria: ['0']
+    [0] trigger=create:water_supply_builtin conditions={}
+data/create/advancement/water_wheel.json
+  Parent: create:andesite_alloy
+  Icon: {'count': 1, 'id': 'create:water_wheel'}
+  Title: {'translate': 'advancement.create.water_wheel'}
+  Criteria: ['0']
+    [0] trigger=create:water_wheel_builtin conditions={}
+data/create/advancement/windmill.json
+  Parent: create:water_wheel
+  Icon: {'count': 1, 'id': 'create:sail_frame'}
+  Title: {'translate': 'advancement.create.windmill'}
+  Criteria: ['0']
+    [0] trigger=create:windmill_builtin conditions={}
+data/create/advancement/windmill_maxed.json
+  Parent: create:andesite_alloy
+  Icon: {'count': 1, 'id': 'create:white_sail'}
+  Title: {'translate': 'advancement.create.windmill_maxed'}
+  Criteria: ['0']
+    [0] trigger=create:windmill_maxed_builtin conditions={}
+data/create/advancement/wrench_goggles.json
+  Parent: create:portable_storage_interface
+  Icon: {'count': 1, 'id': 'create:wrench'}
+  Title: {'translate': 'advancement.create.wrench_goggles'}
+  Criteria: ['0', '1']
+    [0] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:wrench'}]}
+    [1] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'create:goggles'}]}
+============================== irons_artifice ==============================
+data/irons_artifice/advancement/arms.json
+  Parent: irons_artifice:blackpowder_heart
+  Icon: {'count': 1, 'id': 'irons_artifice:flintlock'}
+  Title: {'translate': 'advancements.irons_artifice.arms.title'}
+  Criteria: ['arms']
+    [arms] trigger=irons_artifice:shot_gun conditions={}
+data/irons_artifice/advancement/artifice.json
+  Parent: irons_artifice:blackpowder_heart
+  Icon: {'count': 1, 'id': 'irons_artifice:incendiary_tip_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.artifice.title'}
+  Criteria: ['artifice']
+    [artifice] trigger=irons_artifice:gun_modified conditions={'slots_occupied': {'min': 1}}
+data/irons_artifice/advancement/blackpowder_heart.json
+  Parent: ROOT
+  Icon: {'count': 1, 'id': 'irons_artifice:blackpowder'}
+  Title: {'translate': 'advancements.irons_artifice.root.title'}
+  Criteria: ['blackpowder']
+    [blackpowder] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'irons_artifice:blackpowder'}]}
+data/irons_artifice/advancement/davy_joness_locker.json
+  Parent: irons_artifice:fully_loaded
+  Icon: {'count': 1, 'id': 'irons_artifice:spiral_tip_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.davy_joness_locker.title'}
+  Criteria: ['davy_joness_locker']
+    [davy_joness_locker] trigger=irons_artifice:gun_combat conditions={'killed': True, 'source': 'bullet', 'submerged': True}
+data/irons_artifice/advancement/dont_bring_a_gun_to_a_knife_fight.json
+  Parent: irons_artifice:fully_loaded
+  Icon: {'count': 1, 'id': 'irons_artifice:bayonet_attachment_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.dont_bring_a_gun_to_a_knife_fight.title'}
+  Criteria: ['dont_bring_a_gun_to_a_knife_fight']
+    [dont_bring_a_gun_to_a_knife_fight] trigger=irons_artifice:gun_combat conditions={'killed': True, 'source': 'bayonet'}
+data/irons_artifice/advancement/fan_the_hammer.json
+  Parent: irons_artifice:mag_fed
+  Icon: {'count': 1, 'id': 'irons_artifice:hair_trigger_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.fan_the_hammer.title'}
+  Criteria: ['fan_the_hammer']
+    [fan_the_hammer] trigger=irons_artifice:shot_gun conditions={'shots_in_last_second': {'min': 15}}
+data/irons_artifice/advancement/fistful_of_lead.json
+  Parent: irons_artifice:blackpowder_heart
+  Icon: {'count': 1, 'id': 'irons_artifice:cowboy_hat'}
+  Title: {'translate': 'advancements.irons_artifice.fistful_of_lead.title'}
+  Criteria: ['fistful_of_lead']
+    [fistful_of_lead] trigger=irons_artifice:gun_combat conditions={'insta_reloaded': True, 'killed': True, 'source': 'bullet'}
+data/irons_artifice/advancement/fully_loaded.json
+  Parent: irons_artifice:artifice
+  Icon: {'count': 1, 'id': 'irons_artifice:bullet'}
+  Title: {'translate': 'advancements.irons_artifice.fully_loaded.title'}
+  Criteria: ['fully_loaded']
+    [fully_loaded] trigger=irons_artifice:gun_modified conditions={'slots_full': True}
+data/irons_artifice/advancement/mag_fed.json
+  Parent: irons_artifice:arms
+  Icon: {'count': 1, 'id': 'irons_artifice:six_shooter'}
+  Title: {'translate': 'advancements.irons_artifice.mag_fed.title'}
+  Criteria: ['clockwork_rifle', 'revolver', 'six_shooter']
+    [clockwork_rifle] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'irons_artifice:clockwork_rifle'}]}
+    [revolver] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'irons_artifice:blackpowder_revolver'}]}
+    [six_shooter] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'irons_artifice:six_shooter'}]}
+data/irons_artifice/advancement/over_over_overkill.json
+  Parent: irons_artifice:the_whole_arsenal
+  Icon: {'count': 1, 'id': 'irons_artifice:singularity_charge_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.over_over_overkill.title'}
+  Criteria: ['over_over_overkill']
+    [over_over_overkill] trigger=irons_artifice:gun_combat conditions={'damage': {'min': 100.0}, 'distance': {'min': 0.0}, 'source': 'bullet'}
+data/irons_artifice/advancement/peer_review.json
+  Parent: irons_artifice:arms
+  Icon: {'count': 1, 'id': 'irons_artifice:illificer_spawn_egg'}
+  Title: {'translate': 'advancements.irons_artifice.peer_review.title'}
+  Criteria: ['peer_review']
+    [peer_review] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'irons_artifice:illificer'}}], 'killing_blow': {'tags': [{'expected': True, 'id': 'irons_artifice:bullet'}]}}
+data/irons_artifice/advancement/pistols_at_dawn.json
+  Parent: irons_artifice:blackpowder_heart
+  Icon: {'count': 1, 'id': 'irons_artifice:tricorne'}
+  Title: {'translate': 'advancements.irons_artifice.pistols_at_dawn.title'}
+  Criteria: ['pistols_at_dawn']
+    [pistols_at_dawn] trigger=irons_artifice:gun_combat conditions={'full_magazine': True, 'killed': True, 'player': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'equipment': {'head': {'items': 'irons_artifice:tricorne'}}}}], 'source': 'bullet'}
+data/irons_artifice/advancement/professionals_have_standards.json
+  Parent: irons_artifice:fully_loaded
+  Icon: {'count': 1, 'id': 'irons_artifice:scope_attachment_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.professionals_have_standards.title'}
+  Criteria: ['professionals_have_standards']
+    [professionals_have_standards] trigger=irons_artifice:gun_combat conditions={'damage': {'min': 20.0}, 'distance': {'min': 100.0}, 'source': 'bullet'}
+data/irons_artifice/advancement/seven_sockets.json
+  Parent: irons_artifice:mag_fed
+  Icon: {'count': 1, 'id': 'irons_artifice:arquebus'}
+  Title: {'translate': 'advancements.irons_artifice.seven_sockets.title'}
+  Criteria: ['seven_sockets']
+    [seven_sockets] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'irons_artifice:arquebus'}]}
+data/irons_artifice/advancement/the_whole_arsenal.json
+  Parent: irons_artifice:seven_sockets
+  Icon: {'count': 1, 'id': 'irons_artifice:clockwork_rifle'}
+  Title: {'translate': 'advancements.irons_artifice.the_whole_arsenal.title'}
+  Criteria: ['guns']
+    [guns] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'irons_artifice:flintlock'}, {'items': 'irons_artifice:musket'}, {'items': 'irons_artifice:blunderbuss'}, {'items': 'irons_artifice:blackpowder_revolver'}, {'items': 'irons_artifice:six_shooter'}, {'items': 'irons_artifice:arquebus'}, {'items': 'irons_artifice:clockwork_rifle'}]}
+data/irons_artifice/advancement/through_and_through.json
+  Parent: irons_artifice:fully_loaded
+  Icon: {'count': 1, 'id': 'irons_artifice:steel_core_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.through_and_through.title'}
+  Criteria: ['through_and_through']
+    [through_and_through] trigger=irons_artifice:gun_combat conditions={'killed': True, 'lineage_kills': {'min': 5}, 'source': 'bullet'}
+data/irons_artifice/advancement/ultrakill.json
+  Parent: irons_artifice:over_over_overkill
+  Icon: {'count': 1, 'id': 'irons_artifice:singularity_charge_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.ultrakill.title'}
+  Criteria: ['ultrakill']
+    [ultrakill] trigger=irons_artifice:gun_combat conditions={'damage': {'min': 1000.0}, 'distance': {'min': 0.0}, 'source': 'bullet'}
+data/irons_artifice/advancement/ventilated.json
+  Parent: irons_artifice:fully_loaded
+  Icon: {'count': 1, 'id': 'irons_artifice:scattershot_modifier'}
+  Title: {'translate': 'advancements.irons_artifice.ventilated.title'}
+  Criteria: ['ventilated']
+    [ventilated] trigger=irons_artifice:gun_combat conditions={'pellets_on_target': {'min': 12}, 'source': 'bullet'}
+============================== mowziesmobs ==============================
+data/mowziesmobs/advancement/kill_bluff.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:bluff_rod'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_bluff.title'}
+  Criteria: ['bluff']
+    [bluff] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:bluff'}}
+data/mowziesmobs/advancement/kill_elokosa_howler.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:elokosa_paw_full'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_elokosa_howler.title'}
+  Criteria: ['elokosa_howler']
+    [elokosa_howler] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:elokosa_howler'}}
+data/mowziesmobs/advancement/kill_ferrous_wroughtnaut.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:wrought_helmet'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_ferrous_wroughtnaut.title'}
+  Criteria: ['ferrous_wroughtnaut']
+    [ferrous_wroughtnaut] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:ferrous_wroughtnaut'}}
+data/mowziesmobs/advancement/kill_foliaath.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:foliaath_seed'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_foliaath.title'}
+  Criteria: ['foliaath']
+    [foliaath] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:foliaath'}}
+data/mowziesmobs/advancement/kill_frostmaw.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:ice_crystal'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_frostmaw.title'}
+  Criteria: ['frostmaw']
+    [frostmaw] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:frostmaw'}}
+data/mowziesmobs/advancement/kill_grottol.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'minecraft:diamond'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_grottol.title'}
+  Criteria: ['grottol']
+    [grottol] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:grottol'}}
+data/mowziesmobs/advancement/kill_grottol_fortune.json
+  Parent: mowziesmobs:kill_grottol
+  Icon: {'count': 1, 'id': 'minecraft:diamond_pickaxe'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_grottol_fortune.title'}
+  Criteria: ['steal_crystal']
+    [steal_crystal] trigger=mowziesmobs:kill_grottol_fortune conditions={}
+data/mowziesmobs/advancement/kill_grottol_silk_touch.json
+  Parent: mowziesmobs:kill_grottol
+  Icon: {'count': 1, 'id': 'mowziesmobs:captured_grottol'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_grottol_silk_touch.title'}
+  Criteria: ['steal_crystal']
+    [steal_crystal] trigger=mowziesmobs:kill_grottol_silk_touch conditions={}
+data/mowziesmobs/advancement/kill_naga.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:naga_fang'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_naga.title'}
+  Criteria: ['naga']
+    [naga] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:naga'}}
+data/mowziesmobs/advancement/kill_umvuthana_raptor.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:umvuthana_mask_fury'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_umvuthana_raptor.title'}
+  Criteria: ['umvuthana_raptor']
+    [umvuthana_raptor] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:umvuthana_raptor'}}
+data/mowziesmobs/advancement/kill_umvuthi.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:sol_visage'}
+  Title: {'translate': 'advancements.mowziesmobs.kill_umvuthi.title'}
+  Criteria: ['barako']
+    [barako] trigger=minecraft:player_killed_entity conditions={'entity': {'type': 'mowziesmobs:umvuthi'}}
+data/mowziesmobs/advancement/root.json
+  Parent: ROOT
+  Icon: {'count': 1, 'id': 'mowziesmobs:logo'}
+  Title: {'translate': 'advancements.mowziesmobs.root.title'}
+  Criteria: ['custom_test_name']
+    [custom_test_name] trigger=minecraft:tick conditions={}
+data/mowziesmobs/advancement/sculptor_challenge.json
+  Parent: mowziesmobs:root
+  Icon: {'count': 1, 'id': 'mowziesmobs:earthrend_gauntlet'}
+  Title: {'translate': 'advancements.mowziesmobs.sculptor_challenge.title'}
+  Criteria: ['sculptor_challenge']
+    [sculptor_challenge] trigger=mowziesmobs:sculptor_challenge conditions={}
+data/mowziesmobs/advancement/sculptor_failure.json
+  Parent: mowziesmobs:sculptor_challenge
+  Icon: {'count': 1, 'id': 'minecraft:beef'}
+  Title: {'translate': 'advancements.mowziesmobs.sculptor_failure.title'}
+  Criteria: ['sculptor_failure']
+    [sculptor_failure] trigger=mowziesmobs:sculptor_failure conditions={}
+data/mowziesmobs/advancement/sneak_grove.json
+  Parent: mowziesmobs:kill_umvuthi
+  Icon: {'count': 1, 'id': 'mowziesmobs:umvuthana_mask_fear'}
+  Title: {'translate': 'advancements.mowziesmobs.sneak_grove.title'}
+  Criteria: ['sneak_grove']
+    [sneak_grove] trigger=mowziesmobs:sneak_grove conditions={}
+data/mowziesmobs/advancement/steal_ice_crystal.json
+  Parent: mowziesmobs:kill_frostmaw
+  Icon: {'count': 1, 'id': 'minecraft:potion'}
+  Title: {'translate': 'advancements.mowziesmobs.steal_ice_crystal.title'}
+  Criteria: ['steal_crystal']
+    [steal_crystal] trigger=mowziesmobs:steal_ice_crystal conditions={}
+data/mowziesmobs/advancement/suns_blessing.json
+  Parent: mowziesmobs:sneak_grove
+  Icon: {'count': 1, 'id': 'mowziesmobs:grant_suns_blessing'}
+  Title: {'translate': 'advancements.mowziesmobs.suns_blessing.title'}
+  Criteria: ['get_suns_blessing']
+    [get_suns_blessing] trigger=minecraft:effects_changed conditions={'effects': {'mowziesmobs:suns_blessing': {}}}
+============================== block_factorys_bosses ==============================
+data/block_factorys_bosses/advancement/die_boss.json
+  Parent: ROOT
+  Icon: {'components': {'minecraft:custom_model_data': 3}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.die_boss.title'}
+  Criteria: ['die_to_boss']
+    [die_to_boss] trigger=minecraft:entity_killed_player conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': '#block_factorys_bosses:bf_boss'}}]}
+data/block_factorys_bosses/advancement/kill_all_bosses.json
+  Parent: block_factorys_bosses:kill_boss_under_minute
+  Icon: {'components': {'minecraft:custom_model_data': 4}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.kill_all_bosses.title'}
+  Criteria: ['kill_dragon', 'kill_knight', 'kill_kraken', 'kill_worm', 'kill_yeti']
+    [kill_dragon] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:infernal_dragon'}}]}
+    [kill_knight] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:underworld_knight'}}]}
+    [kill_kraken] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:kraken'}}]}
+    [kill_worm] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:sandworm'}}]}
+    [kill_yeti] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:yeti'}}]}
+data/block_factorys_bosses/advancement/kill_boss_under_minute.json
+  Parent: block_factorys_bosses:die_boss
+  Icon: {'components': {'minecraft:custom_model_data': 6}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.kill_boss_under_minute.title'}
+  Criteria: ['kill_boss_under_minute_0']
+    [kill_boss_under_minute_0] trigger=minecraft:impossible conditions={}
+data/block_factorys_bosses/advancement/kill_dragon.json
+  Parent: block_factorys_bosses:die_boss
+  Icon: {'components': {'minecraft:custom_model_data': -1}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.kill_dragon.title'}
+  Criteria: ['kill']
+    [kill] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:infernal_dragon'}}]}
+data/block_factorys_bosses/advancement/kill_kraken.json
+  Parent: block_factorys_bosses:die_boss
+  Icon: {'components': {'minecraft:custom_model_data': 11}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.kill_kraken.title'}
+  Criteria: ['kill']
+    [kill] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:kraken'}}]}
+data/block_factorys_bosses/advancement/kill_sandworm.json
+  Parent: block_factorys_bosses:die_boss
+  Icon: {'components': {'minecraft:custom_model_data': 7}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.kill_sandworm.title'}
+  Criteria: ['kill']
+    [kill] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:sandworm'}}]}
+data/block_factorys_bosses/advancement/kill_underworld_knight.json
+  Parent: block_factorys_bosses:die_boss
+  Icon: {'components': {'minecraft:custom_model_data': 1}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.kill_underworld_knight.title'}
+  Criteria: ['kill']
+    [kill] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:underworld_knight'}}]}
+data/block_factorys_bosses/advancement/kill_yeti.json
+  Parent: block_factorys_bosses:die_boss
+  Icon: {'components': {'minecraft:custom_model_data': 9}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.kill_yeti.title'}
+  Criteria: ['kill']
+    [kill] trigger=minecraft:player_killed_entity conditions={'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'type': 'block_factorys_bosses:yeti'}}]}
+data/block_factorys_bosses/advancement/no_hit_dragon.json
+  Parent: block_factorys_bosses:kill_dragon
+  Icon: {'components': {'minecraft:custom_model_data': 0}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.no_hit_dragon.title'}
+  Criteria: ['no_hit_dragon_0']
+    [no_hit_dragon_0] trigger=minecraft:impossible conditions={}
+data/block_factorys_bosses/advancement/no_hit_kraken.json
+  Parent: block_factorys_bosses:kill_kraken
+  Icon: {'components': {'minecraft:custom_model_data': 12}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.no_hit_kraken.title'}
+  Criteria: ['no_hit_kraken_0']
+    [no_hit_kraken_0] trigger=minecraft:impossible conditions={}
+data/block_factorys_bosses/advancement/no_hit_sandworm.json
+  Parent: block_factorys_bosses:kill_sandworm
+  Icon: {'components': {'minecraft:custom_model_data': 8}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.no_hit_sandworm.title'}
+  Criteria: ['no_hit_sandworm_0']
+    [no_hit_sandworm_0] trigger=minecraft:impossible conditions={}
+data/block_factorys_bosses/advancement/no_hit_underworld_knight.json
+  Parent: block_factorys_bosses:kill_underworld_knight
+  Icon: {'components': {'minecraft:custom_model_data': 2}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.no_hit_underworld_knight.title'}
+  Criteria: ['no_hit_underworld_knight_0']
+    [no_hit_underworld_knight_0] trigger=minecraft:impossible conditions={}
+data/block_factorys_bosses/advancement/no_hit_yeti.json
+  Parent: block_factorys_bosses:kill_yeti
+  Icon: {'components': {'minecraft:custom_model_data': 10}, 'count': 1, 'id': 'block_factorys_bosses:achievement_icons'}
+  Title: {'translate': 'advancement.no_hit_yeti.title'}
+  Criteria: ['no_hit_yeti_0']
+    [no_hit_yeti_0] trigger=minecraft:impossible conditions={}
+============================== overgeared ==============================
+data/overgeared/advancement/blueprint.json
+  Parent: overgeared:making_anvil
+  Icon: {'id': 'overgeared:blueprint'}
+  Title: Drafted To Forge
+  Criteria: ['blueprint']
+    [blueprint] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'overgeared:blueprint'}]}
+data/overgeared/advancement/casting.json
+  Parent: overgeared:rock_knapping
+  Icon: {'id': 'overgeared:clay_tool_cast'}
+  Title: Cast Off!
+  Criteria: ['knapped_item']
+    [knapped_item] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'overgeared:clay_tool_cast'}]}
+data/overgeared/advancement/diamond_template.json
+  Parent: overgeared:root
+  Icon: {'id': 'overgeared:diamond_upgrade_smithing_template'}
+  Title: Chekhov's Template
+  Criteria: ['knapped_item']
+    [knapped_item] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'overgeared:diamond_upgrade_smithing_template'}]}
+data/overgeared/advancement/hammer.json
+  Parent: overgeared:casting
+  Icon: {'id': 'overgeared:copper_smithing_hammer'}
+  Title: Hammerin' Time!
+  Criteria: ['smithing_hammer']
+    [smithing_hammer] trigger=minecraft:inventory_changed conditions={'items': [{'items': '#overgeared:smithing_hammers'}]}
+data/overgeared/advancement/making_anvil.json
+  Parent: overgeared:hammer
+  Icon: {'id': 'overgeared:stone_anvil'}
+  Title: Anvil Acquired
+  Criteria: ['make_anvil']
+    [make_anvil] trigger=overgeared:make_smithing_anvil conditions={}
+data/overgeared/advancement/master_forging.json
+  Parent: overgeared:perfect_forging
+  Icon: {'id': 'minecraft:netherite_pickaxe'}
+  Title: Master Taste!
+  Criteria: ['master_forging']
+    [master_forging] trigger=overgeared:forging_quality conditions={'quality': 'master'}
+data/overgeared/advancement/max_blueprint.json
+  Parent: overgeared:blueprint
+  Icon: {'id': 'overgeared:blueprint'}
+  Title: Forged to Draft
+  Criteria: ['max_blueprint']
+    [max_blueprint] trigger=overgeared:max_level_blueprint conditions={}
+data/overgeared/advancement/nether_casting.json
+  Parent: overgeared:casting
+  Icon: {'id': 'overgeared:nether_tool_cast'}
+  Title: Hyper Cast Off!
+  Criteria: ['knapped_item']
+    [knapped_item] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'overgeared:nether_tool_cast'}]}
+data/overgeared/advancement/perfect_forging.json
+  Parent: overgeared:blueprint
+  Icon: {'id': 'minecraft:diamond_pickaxe'}
+  Title: Perfect Rise!
+  Criteria: ['perfect_forging']
+    [perfect_forging] trigger=overgeared:forging_quality conditions={'quality': 'perfect'}
+data/overgeared/advancement/rock_knapping.json
+  Parent: overgeared:root
+  Icon: {'id': 'overgeared:knappable_rock'}
+  Title: Stone Age Artisan
+  Criteria: ['knapping']
+    [knapping] trigger=overgeared:finished_knapping conditions={}
+data/overgeared/advancement/root.json
+  Parent: ROOT
+  Icon: {'id': 'overgeared:smithing_hammer'}
+  Title: Overgeared
+  Criteria: ['Trigger']
+    [Trigger] trigger=minecraft:tick conditions={}
+data/overgeared/advancement/steel_pickaxe.json
+  Parent: overgeared:making_anvil
+  Icon: {'id': 'overgeared:steel_pickaxe'}
+  Title: Steel Yourself
+  Criteria: ['smithing_hammer']
+    [smithing_hammer] trigger=minecraft:inventory_changed conditions={'items': [{'items': 'overgeared:steel_pickaxe'}]}

@@ -1,0 +1,17 @@
+{
+  "type": "overgeared:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "minecraft:survives_explosion"
+      }
+    },
+    {
+      "chance": 0.0,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "count": 0,
+  "item": "minecraft:air"
+}

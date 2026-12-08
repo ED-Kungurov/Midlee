@@ -1,0 +1,26 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "two_handed_evening_star"
+  ],
+  "hammering": 7,
+  "key": {
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    },
+    "S": {
+      "item": "magistuarmory:small_steel_plate"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "SIS",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_two_handed_evening_star_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}

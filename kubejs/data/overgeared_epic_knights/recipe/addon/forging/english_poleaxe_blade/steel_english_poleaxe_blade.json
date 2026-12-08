@@ -1,0 +1,26 @@
+{
+  "type": "overgeared:forging",
+  "blueprint": [
+    "english_poleaxe"
+  ],
+  "hammering": 5,
+  "key": {
+    "I": {
+      "item": "overgeared:heated_steel_ingot"
+    },
+    "P": {
+      "item": "overgeared:steel_plate"
+    }
+  },
+  "needs_minigame": true,
+  "pattern": [
+    "PI ",
+    "  I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "overgeared_epic_knights:steel_english_poleaxe_blade"
+  },
+  "show_notification": false,
+  "requires_blueprint": false
+}
